@@ -154,7 +154,7 @@
             <label for="channel-select">Канал</label>
             <select id="channel-select" aria-label="Активный канал"><option value="">загрузка…</option></select>
           </div>
-          <button class="btn btn-mini btn-ghost" id="top-sub-btn" data-act="sub-open" type="button">Подписка <b class="nav-badge" id="sub-badge" hidden>0</b></button>
+          <!-- subscription removed -->
           <button class="btn btn-mini btn-ghost" id="top-logout" data-act="user-logout" type="button" hidden>Выйти</button>
           <div class="conn-pill" id="conn-pill"><span class="dot"></span><span>Проверяю…</span></div>
         </div>
@@ -170,7 +170,7 @@
     <div class="modal gift-modal" role="dialog" aria-modal="true" aria-labelledby="gift-modal-title">
       <div class="gift-anim" aria-hidden="true"><span></span><span></span><span></span></div>
       <h2 id="gift-modal-title">Вам пришёл подарок!</h2>
-      <p id="gift-modal-text" class="muted">Кто-то подарил вам платную подписку.</p>
+      <p id="gift-modal-text" class="muted">Кто-то подарил вам доступ.</p>
       <div class="row-tight" style="justify-content:center;margin-top:16px">
         <button class="btn btn-primary" id="gift-claim-btn" type="button">Забрать</button>
       </div>
@@ -190,7 +190,7 @@
   <div class="toast" id="toast" role="status"></div>
   <script src="app.js"></script>
   <div class="modal-backdrop" id="sub-modal" hidden>
-    <div class="modal-card sub-modal-card" role="dialog" aria-modal="true" aria-label="Подписка">
+    <div class="modal-card sub-modal-card" role="dialog" aria-modal="true" aria-label="Доступ">
       <button class="btn btn-mini btn-ghost modal-close" type="button" data-act="sub-close" aria-label="Закрыть">✕</button>
       <div id="sub-modal-body"></div>
     </div>
