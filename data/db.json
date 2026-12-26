@@ -1,0 +1,6485 @@
+{
+  "version": 3,
+  "active": "miseven15",
+  "channels": {
+    "oebyua_live": {
+      "createdAt": 1793207685437,
+      "settings": {
+        "prefix": "!",
+        "botName": "Boombot",
+        "pointsName": "байты",
+        "pointsPerMinute": 1,
+        "announceFollows": true,
+        "announceSubs": true,
+        "announceRaids": true,
+        "joinMessage": "",
+        "replyToUser": false,
+        "moderation": {
+          "enabled": true,
+          "caps": {
+            "enabled": true,
+            "percent": 30,
+            "minLength": 20,
+            "action": "timeout",
+            "duration": 600
+          },
+          "links": {
+            "enabled": true,
+            "permitMods": true,
+            "whitelist": [
+              "misevenbat.surge.sh",
+              "youtube.com",
+              "youtu.be",
+              "twitch.tv",
+              "clips.twitch.tv",
+              "github.com",
+              "tiktok.com"
+            ],
+            "action": "delete"
+          },
+          "symbols": {
+            "enabled": true,
+            "percent": 55,
+            "minLength": 15,
+            "action": "delete"
+          },
+          "repetition": {
+            "enabled": true,
+            "maxRepeat": 4,
+            "action": "delete"
+          },
+          "emotes": {
+            "enabled": true,
+            "max": 10,
+            "action": "delete"
+          },
+          "mentions": {
+            "enabled": true,
+            "max": 1,
+            "action": "delete"
+          },
+          "strikes": {
+            "timeout": 900,
+            "banAfter": 4
+          },
+          "words": [
+            {
+              "id": "wmw7zd6ovf0v5",
+              "word": "Гей",
+              "scope": "all",
+              "user": "",
+              "response": "",
+              "action": "timeout",
+              "duration": 300,
+              "enabled": true
+            },
+            {
+              "id": "wmw7zd9jp7g2u",
+              "word": "лох",
+              "scope": "all",
+              "user": "",
+              "response": "",
+              "action": "timeout",
+              "duration": 300,
+              "enabled": true
+            },
+            {
+              "id": "wmw7zddacs0an",
+              "word": "уебан",
+              "scope": "all",
+              "user": "",
+              "response": "",
+              "action": "timeout",
+              "duration": 300,
+              "enabled": true
+            },
+            {
+              "id": "wmw7zdg64ch6f",
+              "word": "жирдяй",
+              "scope": "all",
+              "user": "",
+              "response": "",
+              "action": "timeout",
+              "duration": 300,
+              "enabled": true
+            },
+            {
+              "id": "wmw7zdif8oayx",
+              "word": "хуила",
+              "scope": "all",
+              "user": "",
+              "response": "",
+              "action": "timeout",
+              "duration": 300,
+              "enabled": true
+            },
+            {
+              "id": "wmw7zdkucc9ce",
+              "word": "мудила",
+              "scope": "all",
+              "user": "",
+              "response": "",
+              "action": "timeout",
+              "duration": 300,
+              "enabled": true
+            },
+            {
+              "id": "wmw7zdouzrkf2",
+              "word": "урод",
+              "scope": "all",
+              "user": "",
+              "response": "",
+              "action": "timeout",
+              "duration": 300,
+              "enabled": true
+            },
+            {
+              "id": "wmw7zdrccjf78",
+              "word": "пузатый",
+              "scope": "all",
+              "user": "",
+              "response": "",
+              "action": "timeout",
+              "duration": 300,
+              "enabled": true
+            },
+            {
+              "id": "wmw7zdt1neyz8",
+              "word": "кфс",
+              "scope": "all",
+              "user": "",
+              "response": "",
+              "action": "timeout",
+              "duration": 300,
+              "enabled": true
+            },
+            {
+              "id": "wmw7zdupnjs9l",
+              "word": "67",
+              "scope": "all",
+              "user": "",
+              "response": "",
+              "action": "timeout",
+              "duration": 300,
+              "enabled": true
+            }
+          ]
+        },
+        "timers": {
+          "enabled": true,
+          "minLines": 5
+        },
+        "daily": {
+          "enabled": true,
+          "amount": 100
+        },
+        "audience": {
+          "enabled": true,
+          "join": {
+            "enabled": true,
+            "message": "Новый пользователь на моём стриме ({user})",
+            "delay": 2
+          },
+          "leave": {
+            "enabled": true,
+            "message": "Пользователь решил покинуть мой канал ({user})"
+          },
+          "effect": {
+            "enabled": false,
+            "photoUrl": "",
+            "audioUrl": "",
+            "caption": "приветствую на моем канале !",
+            "captionColor": "#ffffff",
+            "playSec": 5,
+            "fadeSec": 2,
+            "volume": 100,
+            "photoLibrary": [],
+            "audioLibrary": []
+          }
+        }
+      },
+      "commands": [],
+      "timers": [
+        {
+          "id": "t1",
+          "text": "Не забывай Зафолловится на меня чудик",
+          "intervalMin": 10,
+          "minLines": 5,
+          "enabled": true,
+          "lines": 0,
+          "lastAt": 0
+        },
+        {
+          "id": "t2",
+          "text": "Вась а донат Ты не хотел бы Мне закинуть?",
+          "intervalMin": 10,
+          "minLines": 5,
+          "enabled": true,
+          "lines": 0,
+          "lastAt": 0
+        }
+      ],
+      "users": {},
+      "quick": {
+        "users": {},
+        "updatedAt": 0
+      },
+      "responder": {
+        "enabled": false,
+        "model": "",
+        "aggression": 50,
+        "elegance": 50,
+        "intelligence": 50,
+        "byName": false,
+        "policyAccepted": false,
+        "policyAcceptedAt": 0,
+        "policyId": "",
+        "profanity": false
+      },
+      "giveaway": {
+        "active": true,
+        "keyword": "2",
+        "title": "Розыгрыш",
+        "winners": 1,
+        "subOnly": false,
+        "followerOnly": false,
+        "entries": [],
+        "startedAt": 1794152269689,
+        "endsAt": 0,
+        "finishedAt": 0,
+        "lastWinners": [],
+        "winnersHistory": [],
+        "mode": "wheel",
+        "rollAction": "random",
+        "speed": "slow",
+        "blocked": [],
+        "lastWinner": null
+      },
+      "chat": [],
+      "poll": {
+        "active": false,
+        "question": "",
+        "options": [],
+        "voters": {},
+        "startedAt": 0,
+        "endsAt": 0,
+        "finishedAt": 0,
+        "result": ""
+      },
+      "stats": {
+        "messages": 0,
+        "commands": 0,
+        "deleted": 0,
+        "timeouts": 0,
+        "startedAt": 1793207685437,
+        "first": null
+      },
+      "activity": [],
+      "packCode": "",
+      "downloadedPacks": [],
+      "version": 2
+    },
+    "miseven15": {
+      "createdAt": 1794237275307,
+      "settings": {
+        "prefix": "!",
+        "botName": "Boombot",
+        "pointsName": "баллы",
+        "pointsPerMinute": 1,
+        "announceFollows": true,
+        "announceSubs": true,
+        "announceRaids": true,
+        "joinMessage": "",
+        "replyToUser": false,
+        "moderation": {
+          "enabled": true,
+          "caps": {
+            "enabled": false,
+            "percent": 41,
+            "minLength": 9,
+            "action": "timeout",
+            "duration": 600
+          },
+          "links": {
+            "enabled": true,
+            "action": "delete",
+            "whitelist": [
+              "twitch.tv",
+              "clips.twitch.tv",
+              "youtube.com",
+              "youtu.be"
+            ]
+          },
+          "symbols": {
+            "enabled": false,
+            "percent": 60,
+            "minLength": 10,
+            "action": "delete"
+          },
+          "repetition": {
+            "enabled": false,
+            "minLength": 12,
+            "maxRepeat": 4,
+            "action": "delete"
+          },
+          "emotes": {
+            "enabled": false,
+            "max": 8,
+            "action": "delete"
+          },
+          "mentions": {
+            "enabled": false,
+            "max": 4,
+            "action": "delete"
+          },
+          "words": [
+            {
+              "id": "wmw9g3yd6sv9o",
+              "word": "67",
+              "scope": "all",
+              "user": "",
+              "response": "Успокойся кфс монстер",
+              "action": "timeout",
+              "duration": 120,
+              "enabled": false
+            },
+            {
+              "id": "wmw9g480qc1nt",
+              "word": "кфс",
+              "scope": "all",
+              "user": "",
+              "response": "Успокойся кфс монстер",
+              "action": "timeout",
+              "duration": 120,
+              "enabled": false
+            },
+            {
+              "id": "wmw9g4j2gz72n",
+              "word": "лох",
+              "scope": "all",
+              "user": "",
+              "response": "Успокойся кфс монстер",
+              "action": "timeout",
+              "duration": 300,
+              "enabled": false
+            },
+            {
+              "id": "wmwrmp546y2vb",
+              "word": "жирный",
+              "scope": "all",
+              "user": "",
+              "response": "",
+              "action": "timeout",
+              "duration": 300,
+              "enabled": false
+            },
+            {
+              "id": "wmwrmpbetqjfc",
+              "word": "бикмаг",
+              "scope": "all",
+              "user": "",
+              "response": "",
+              "action": "timeout",
+              "duration": 300,
+              "enabled": false
+            },
+            {
+              "id": "wmwrmpk77o9ab",
+              "word": "нигер",
+              "scope": "all",
+              "user": "",
+              "response": "",
+              "action": "timeout",
+              "duration": 300,
+              "enabled": false
+            },
+            {
+              "id": "wmxgd4d22ga03",
+              "word": "мама",
+              "scope": "all",
+              "user": "",
+              "response": "",
+              "action": "timeout",
+              "duration": 300,
+              "enabled": false
+            },
+            {
+              "id": "wmxgd4go5y55o",
+              "word": "мать",
+              "scope": "all",
+              "user": "",
+              "response": "",
+              "action": "timeout",
+              "duration": 300,
+              "enabled": false
+            },
+            {
+              "id": "wmxgd4jvgvq2n",
+              "word": "папа",
+              "scope": "all",
+              "user": "",
+              "response": "",
+              "action": "timeout",
+              "duration": 300,
+              "enabled": false
+            },
+            {
+              "id": "wmxgd4nhg81ge",
+              "word": "пахан",
+              "scope": "all",
+              "user": "",
+              "response": "",
+              "action": "timeout",
+              "duration": 300,
+              "enabled": false
+            },
+            {
+              "id": "wmxgd4ql8kzut",
+              "word": "отец",
+              "scope": "all",
+              "user": "",
+              "response": "",
+              "action": "timeout",
+              "duration": 300,
+              "enabled": false
+            }
+          ],
+          "strikes": {
+            "enabled": true,
+            "timeoutAt": 1,
+            "timeout": 240,
+            "banAfter": 2
+          }
+        },
+        "timers": {
+          "enabled": true,
+          "minLines": 5
+        },
+        "daily": {
+          "enabled": true,
+          "amount": 100
+        },
+        "audience": {
+          "enabled": true,
+          "join": {
+            "enabled": true,
+            "message": "Новый пользователь на моём стриме ({user})",
+            "delay": 1
+          },
+          "leave": {
+            "enabled": true,
+            "message": "Пользователь решил покинуть мой канал ({user})"
+          },
+          "effect": {
+            "enabled": true,
+            "photoUrl": "/media/5e956a3f82730c4f6c0d7f33ce1c434fde0d81284e387160d365cd03ebcc2508/829a659b25874a09bf0c84fdaaf5ab28.png",
+            "audioUrl": "/media/5e956a3f82730c4f6c0d7f33ce1c434fde0d81284e387160d365cd03ebcc2508/a7e20431d05b4e2f9418eaea4ea23992.mp3",
+            "caption": "новая сигма на моем канале !",
+            "captionColor": "#0d12d5",
+            "playSec": 8,
+            "fadeSec": 8,
+            "volume": 37,
+            "photoLibrary": [
+              {
+                "url": "/media/5e956a3f82730c4f6c0d7f33ce1c434fde0d81284e387160d365cd03ebcc2508/829a659b25874a09bf0c84fdaaf5ab28.png",
+                "name": "Снимок экрана 2026-11-22 122136.png",
+                "at": 1795332104888
+              },
+              {
+                "url": "/media/5e956a3f82730c4f6c0d7f33ce1c434fde0d81284e387160d365cd03ebcc2508/e87cac6d995c46f2b0e2b901708eb9de.png",
+                "name": "Снимок экрана 2026-11-22 122056.png",
+                "at": 1795332069114
+              },
+              {
+                "url": "/media/5e956a3f82730c4f6c0d7f33ce1c434fde0d81284e387160d365cd03ebcc2508/481a40b3fd31433dbb202cfa4b911cec.jpg",
+                "name": "481a40b3fd31433dbb202cfa4b911cec.jpg",
+                "at": 0
+              }
+            ],
+            "audioLibrary": [
+              {
+                "url": "/media/5e956a3f82730c4f6c0d7f33ce1c434fde0d81284e387160d365cd03ebcc2508/a7e20431d05b4e2f9418eaea4ea23992.mp3",
+                "name": "VID_20261122_121636 (online-audio-converter.com).mp3",
+                "at": 1795331987867
+              },
+              {
+                "url": "/media/5e956a3f82730c4f6c0d7f33ce1c434fde0d81284e387160d365cd03ebcc2508/93b192b62ec541e6bba13aeb5f34c8e1.mp3",
+                "name": "93b192b62ec541e6bba13aeb5f34c8e1.mp3",
+                "at": 0
+              }
+            ]
+          }
+        }
+      },
+      "commands": [
+        {
+          "id": "cmw9ezsbo",
+          "trigger": "ку",
+          "response": "дарова вась",
+          "level": 0,
+          "cooldown": 1,
+          "enabled": true,
+          "count": 14,
+          "aliases": []
+        },
+        {
+          "id": "cmwdpwgrt",
+          "trigger": "рост",
+          "response": "Братишка Твой рост $(random 1.50-1.90)",
+          "level": 0,
+          "cooldown": 5,
+          "enabled": false,
+          "count": 1,
+          "aliases": []
+        },
+        {
+          "id": "cmwj8bdw6",
+          "trigger": "см",
+          "response": "$(user) У тебя всего $(random 10-25) см",
+          "level": 0,
+          "cooldown": 5,
+          "enabled": true,
+          "count": 14,
+          "aliases": []
+        },
+        {
+          "id": "cmwj8cxiy",
+          "trigger": "iq",
+          "response": "$(user) У тебя  $(random 90-140) Iq",
+          "level": 0,
+          "cooldown": 5,
+          "enabled": true,
+          "count": 7,
+          "aliases": []
+        },
+        {
+          "id": "cmwj8leti",
+          "trigger": "onlyfans",
+          "response": "Еще не создал",
+          "level": 0,
+          "cooldown": 5,
+          "enabled": true,
+          "count": 4,
+          "aliases": []
+        },
+        {
+          "id": "cmwjggjlw",
+          "trigger": "кубик",
+          "response": "🎲 Выпало: $(random 1-6)",
+          "level": 0,
+          "cooldown": 5,
+          "enabled": false,
+          "count": 0,
+          "aliases": []
+        },
+        {
+          "id": "cmx05th8x",
+          "trigger": "привет",
+          "response": "дарова вась",
+          "level": 0,
+          "cooldown": 1,
+          "enabled": false,
+          "count": 0,
+          "aliases": []
+        },
+        {
+          "id": "cmx0fbkt6",
+          "trigger": "хеллоу",
+          "response": "ку вась",
+          "level": 0,
+          "cooldown": 1,
+          "enabled": false,
+          "count": 0,
+          "aliases": []
+        },
+        {
+          "id": "cmxbnw0go",
+          "trigger": "ник",
+          "response": "ник Rengoky12GG",
+          "level": 0,
+          "cooldown": 1,
+          "enabled": true,
+          "count": 8,
+          "aliases": []
+        }
+      ],
+      "timers": [
+        {
+          "id": "t1",
+          "text": "Мой Twitch чат-бот Misevenbot постоянно развивается и совершенствуется с каждым днём - https://boombot.surge.sh/",
+          "intervalMin": 7,
+          "minLines": 0,
+          "enabled": true,
+          "lines": 324,
+          "lastAt": 1798282613236
+        },
+        {
+          "id": "t2",
+          "text": "Заходи на мой сайт с фиксами, чтобы всегда быть в курсе свежих новинок! - https://misevenbat.surge.sh",
+          "intervalMin": 11,
+          "minLines": 0,
+          "enabled": true,
+          "lines": 342,
+          "lastAt": 1798282179637
+        },
+        {
+          "id": "tmwj8w0e5",
+          "text": "вася Донат закинул Мужское проявил - https://www.donationalerts.com/dashboard",
+          "intervalMin": 3,
+          "minLines": 0,
+          "enabled": true,
+          "lines": 317,
+          "lastAt": 1798282952024
+        },
+        {
+          "id": "tmx97kmah",
+          "text": "Хочешь пообщаться со мной? Для этого есть Boomly — мой мессенджер, который я ежедневно улучшаю и стремлюсь сделать конкуренто способным. - https://boomly.surge.sh/",
+          "intervalMin": 4,
+          "minLines": 0,
+          "enabled": true,
+          "lines": 114,
+          "lastAt": 1798282822113
+        },
+        {
+          "id": "tmy1wpzkz",
+          "text": "Хочешь поиграть со своим другом BeamNG Drive по сети тебе на BeamRu -  https://beamru.surge.sh/",
+          "intervalMin": 15,
+          "minLines": 0,
+          "enabled": true,
+          "lines": 12,
+          "lastAt": 1798282366967
+        }
+      ],
+      "users": {
+        "miseven15": {
+          "points": 807,
+          "messages": 420,
+          "firstSeen": 1794238417555,
+          "lastSeen": 1797865726091,
+          "strikes": 0,
+          "watched": 807,
+          "lastStream": 1797852510000
+        },
+        "nightbot": {
+          "points": 30,
+          "messages": 8,
+          "firstSeen": 1794238508410,
+          "lastSeen": 1794239724433,
+          "strikes": 0,
+          "watched": 30,
+          "lastStream": 1794239090000
+        },
+        "drakabloxxer": {
+          "points": 2889,
+          "messages": 1079,
+          "firstSeen": 1794239146821,
+          "lastSeen": 1798278360296,
+          "strikes": 10,
+          "watched": 2489,
+          "lastStream": 1798275609000
+        },
+        "streamlabs": {
+          "points": 15,
+          "messages": 4,
+          "firstSeen": 1794239339356,
+          "lastSeen": 1794239699439,
+          "strikes": 0,
+          "watched": 15,
+          "lastStream": 1794239090000
+        },
+        "trosalbos": {
+          "points": 4895,
+          "messages": 1528,
+          "firstSeen": 1794239910824,
+          "lastSeen": 1798282691318,
+          "strikes": 7,
+          "watched": 2095,
+          "lastStream": 1798275609000
+        },
+        "x2benl": {
+          "points": 99,
+          "messages": 28,
+          "firstSeen": 1794242038543,
+          "lastSeen": 1798278225886,
+          "strikes": 0,
+          "watched": 99,
+          "lastStream": 1798275609000
+        },
+        "citopluned": {
+          "points": 21,
+          "messages": 4,
+          "firstSeen": 1794411916855,
+          "lastSeen": 1794413538721,
+          "strikes": 0,
+          "watched": 21
+        },
+        "drakobloxxer2": {
+          "points": 28,
+          "messages": 9,
+          "firstSeen": 1794842257222,
+          "lastSeen": 1794845161049,
+          "strikes": 2,
+          "watched": 28,
+          "lastStream": 1794842219000
+        },
+        "sdsdasdaaq": {
+          "points": 896,
+          "messages": 316,
+          "firstSeen": 1795015779744,
+          "lastSeen": 1797860075631,
+          "strikes": 3,
+          "watched": 896,
+          "lastStream": 1797852510000
+        },
+        "patryc5005ag": {
+          "points": 11,
+          "messages": 3,
+          "firstSeen": 1795020770625,
+          "lastSeen": 1795020836490,
+          "strikes": 0,
+          "watched": 11,
+          "lastStream": 1795014846000
+        },
+        "mrits_faster": {
+          "points": 45,
+          "messages": 40,
+          "firstSeen": 1795188465487,
+          "lastSeen": 1795348019859,
+          "strikes": 0,
+          "watched": 45,
+          "lastStream": 1795339151000
+        },
+        "kotiki_lychshie": {
+          "points": 328,
+          "messages": 166,
+          "firstSeen": 1795189688132,
+          "lastSeen": 1798278985544,
+          "strikes": 0,
+          "watched": 328,
+          "lastStream": 1798275609000
+        },
+        "ky1soq": {
+          "points": 599,
+          "messages": 291,
+          "firstSeen": 1795190060741,
+          "lastSeen": 1798277574606,
+          "strikes": 0,
+          "watched": 599,
+          "lastStream": 1798275609000
+        },
+        "cblrh1k": {
+          "points": 198,
+          "messages": 137,
+          "firstSeen": 1795195839744,
+          "lastSeen": 1797608699313,
+          "strikes": 0,
+          "watched": 198,
+          "lastStream": 1797606829000
+        },
+        "vksoxx": {
+          "points": 11,
+          "messages": 7,
+          "firstSeen": 1795254492270,
+          "lastSeen": 1795254576215,
+          "strikes": 0,
+          "watched": 11,
+          "lastStream": 1795254070000
+        },
+        "caxarok315313": {
+          "points": 16,
+          "messages": 8,
+          "firstSeen": 1795257456177,
+          "lastSeen": 1795257841666,
+          "strikes": 0,
+          "watched": 16,
+          "lastStream": 1795254070000
+        },
+        "bardashun": {
+          "points": 181,
+          "messages": 65,
+          "firstSeen": 1795258094861,
+          "lastSeen": 1795452903383,
+          "strikes": 0,
+          "watched": 181,
+          "lastStream": 1795448717000
+        },
+        "nayalsky9028": {
+          "points": 10,
+          "messages": 1,
+          "firstSeen": 1795259641235,
+          "lastSeen": 1795259641235,
+          "strikes": 0,
+          "watched": 10,
+          "lastStream": 1795254070000
+        },
+        "maksim2289098875": {
+          "points": 21,
+          "messages": 5,
+          "firstSeen": 1795339188203,
+          "lastSeen": 1795944293955,
+          "strikes": 0,
+          "watched": 21,
+          "lastStream": 1795944187000
+        },
+        "gonnedon228": {
+          "points": 59,
+          "messages": 18,
+          "firstSeen": 1795340792086,
+          "lastSeen": 1795365251395,
+          "strikes": 0,
+          "watched": 59,
+          "lastStream": 1795363517000
+        },
+        "rabuin1": {
+          "points": 35,
+          "messages": 22,
+          "firstSeen": 1795343506984,
+          "lastSeen": 1795450628151,
+          "strikes": 0,
+          "watched": 35,
+          "lastStream": 1795448717000
+        },
+        "super_pupsa": {
+          "points": 36,
+          "messages": 42,
+          "firstSeen": 1795346394380,
+          "lastSeen": 1795347987820,
+          "strikes": 0,
+          "watched": 36,
+          "lastStream": 1795339151000
+        },
+        "super_gyl": {
+          "points": 32,
+          "messages": 26,
+          "firstSeen": 1795346730567,
+          "lastSeen": 1795348005669,
+          "strikes": 0,
+          "watched": 32,
+          "lastStream": 1795339151000
+        },
+        "ulka525": {
+          "points": 29,
+          "messages": 63,
+          "firstSeen": 1795346859545,
+          "lastSeen": 1795348019836,
+          "strikes": 0,
+          "watched": 29,
+          "lastStream": 1795339151000
+        },
+        "slava876533": {
+          "points": 13,
+          "messages": 4,
+          "firstSeen": 1795347310242,
+          "lastSeen": 1795347491276,
+          "strikes": 0,
+          "watched": 13,
+          "lastStream": 1795339151000
+        },
+        "sasiska7647": {
+          "points": 64,
+          "messages": 55,
+          "firstSeen": 1795349764099,
+          "lastSeen": 1795448132085,
+          "strikes": 0,
+          "watched": 64,
+          "lastStream": 1795448086000
+        },
+        "nastyakoshfan": {
+          "points": 10,
+          "messages": 1,
+          "firstSeen": 1795353265275,
+          "lastSeen": 1795353265275,
+          "strikes": 0,
+          "watched": 10
+        },
+        "oliveregz": {
+          "points": 12,
+          "messages": 4,
+          "firstSeen": 1795450134822,
+          "lastSeen": 1795450222573,
+          "strikes": 0,
+          "watched": 12,
+          "lastStream": 1795448717000
+        },
+        "stypapypa_101": {
+          "points": 32,
+          "messages": 22,
+          "firstSeen": 1795451245365,
+          "lastSeen": 1795452606390,
+          "strikes": 0,
+          "watched": 32,
+          "lastStream": 1795448717000
+        },
+        "mrlamayt09": {
+          "points": 17,
+          "messages": 8,
+          "firstSeen": 1795857503040,
+          "lastSeen": 1795857887252,
+          "strikes": 0,
+          "watched": 17,
+          "lastStream": 1795856637000
+        },
+        "vladddddddd228": {
+          "points": 11,
+          "messages": 2,
+          "firstSeen": 1795859831277,
+          "lastSeen": 1795859880580,
+          "strikes": 0,
+          "watched": 11,
+          "lastStream": 1795856637000
+        },
+        "morsianen_nezemlanin": {
+          "points": 10,
+          "messages": 1,
+          "firstSeen": 1795860459051,
+          "lastSeen": 1795860459051,
+          "strikes": 0,
+          "watched": 10,
+          "lastStream": 1795856637000
+        },
+        "sacsrtrg": {
+          "points": 13,
+          "messages": 3,
+          "firstSeen": 1795861823798,
+          "lastSeen": 1795861957242,
+          "strikes": 0,
+          "watched": 13,
+          "lastStream": 1795856637000
+        },
+        "miroslav7258zv": {
+          "points": 21,
+          "messages": 9,
+          "firstSeen": 1795861842103,
+          "lastSeen": 1795862494289,
+          "strikes": 0,
+          "watched": 21,
+          "lastStream": 1795856637000
+        },
+        "cyclik436": {
+          "points": 130,
+          "messages": 88,
+          "firstSeen": 1795862764399,
+          "lastSeen": 1797176203233,
+          "strikes": 0,
+          "watched": 130,
+          "lastStream": 1797175884000
+        },
+        "artemiii2015": {
+          "points": 10,
+          "messages": 1,
+          "firstSeen": 1795864212739,
+          "lastSeen": 1795864212739,
+          "strikes": 0,
+          "watched": 10,
+          "lastStream": 1795856637000
+        },
+        "roblox10884": {
+          "points": 64,
+          "messages": 30,
+          "firstSeen": 1795864586791,
+          "lastSeen": 1795945830443,
+          "strikes": 0,
+          "watched": 64,
+          "lastStream": 1795944187000
+        },
+        "winter_emperor": {
+          "points": 12,
+          "messages": 2,
+          "firstSeen": 1795865049705,
+          "lastSeen": 1795865137276,
+          "strikes": 0,
+          "watched": 12,
+          "lastStream": 1795856637000
+        },
+        "grentbro": {
+          "points": 19,
+          "messages": 7,
+          "firstSeen": 1795865253467,
+          "lastSeen": 1795865826648,
+          "strikes": 0,
+          "watched": 19,
+          "lastStream": 1795856637000
+        },
+        "bimor_": {
+          "points": 99,
+          "messages": 117,
+          "firstSeen": 1795880965686,
+          "lastSeen": 1795886309365,
+          "strikes": 0,
+          "watched": 99,
+          "lastStream": 1795880353000
+        },
+        "videochekatel": {
+          "points": 37,
+          "messages": 8,
+          "firstSeen": 1795882545482,
+          "lastSeen": 1796491685436,
+          "strikes": 0,
+          "watched": 37,
+          "lastStream": 1796488639000
+        },
+        "dasft0774": {
+          "points": 23,
+          "messages": 6,
+          "firstSeen": 1795882985695,
+          "lastSeen": 1795883738437,
+          "strikes": 0,
+          "watched": 23,
+          "lastStream": 1795880353000
+        },
+        "2_fallen2": {
+          "points": 10,
+          "messages": 2,
+          "firstSeen": 1795883596022,
+          "lastSeen": 1795883613206,
+          "strikes": 0,
+          "watched": 10,
+          "lastStream": 1795880353000
+        },
+        "qw4rt0": {
+          "points": 10,
+          "messages": 1,
+          "firstSeen": 1795883733378,
+          "lastSeen": 1795883733378,
+          "strikes": 0,
+          "watched": 10,
+          "lastStream": 1795880353000
+        },
+        "hsshshbs": {
+          "points": 95,
+          "messages": 25,
+          "firstSeen": 1795884076795,
+          "lastSeen": 1796495267259,
+          "strikes": 0,
+          "watched": 95,
+          "lastStream": 1796488639000
+        },
+        "kaka______kaka": {
+          "points": 22,
+          "messages": 13,
+          "firstSeen": 1795884562737,
+          "lastSeen": 1795885293755,
+          "strikes": 0,
+          "watched": 22,
+          "lastStream": 1795880353000
+        },
+        "lelencas_": {
+          "points": 31,
+          "messages": 9,
+          "firstSeen": 1795886191610,
+          "lastSeen": 1795887422877,
+          "strikes": 0,
+          "watched": 31,
+          "lastStream": 1795880353000
+        },
+        "bobiskashmotnik": {
+          "points": 241,
+          "messages": 85,
+          "firstSeen": 1795887833253,
+          "lastSeen": 1797858767559,
+          "strikes": 1,
+          "watched": 241,
+          "lastStream": 1797852510000
+        },
+        "pelnehka228": {
+          "points": 30,
+          "messages": 3,
+          "firstSeen": 1795946151430,
+          "lastSeen": 1798282292296,
+          "strikes": 0,
+          "watched": 30,
+          "lastStream": 1798275609000
+        },
+        "vlad5t368": {
+          "points": 11,
+          "messages": 4,
+          "firstSeen": 1795948785108,
+          "lastSeen": 1795948873419,
+          "strikes": 0,
+          "watched": 11,
+          "lastStream": 1795944187000
+        },
+        "streman_game": {
+          "points": 10,
+          "messages": 1,
+          "firstSeen": 1796401892389,
+          "lastSeen": 1796401892389,
+          "strikes": 0,
+          "watched": 10,
+          "lastStream": 1796399713000
+        },
+        "mrnareszik": {
+          "points": 14,
+          "messages": 7,
+          "firstSeen": 1796463496486,
+          "lastSeen": 1796463718263,
+          "strikes": 0,
+          "watched": 14,
+          "lastStream": 1796462538000
+        },
+        "cmraman268": {
+          "points": 60,
+          "messages": 29,
+          "firstSeen": 1796463962605,
+          "lastSeen": 1796495698995,
+          "strikes": 3,
+          "watched": 60,
+          "lastStream": 1796488639000
+        },
+        "takrt537lkd_nikita": {
+          "points": 10,
+          "messages": 1,
+          "firstSeen": 1796464004672,
+          "lastSeen": 1796464004672,
+          "strikes": 0,
+          "watched": 10,
+          "lastStream": 1796462538000
+        },
+        "zertva67": {
+          "points": 10,
+          "messages": 1,
+          "firstSeen": 1796464661128,
+          "lastSeen": 1796464661128,
+          "strikes": 0,
+          "watched": 10,
+          "lastStream": 1796462538000
+        },
+        "glyt_stream": {
+          "points": 195,
+          "messages": 139,
+          "firstSeen": 1796465626217,
+          "lastSeen": 1798216941443,
+          "strikes": 1,
+          "watched": 195,
+          "lastStream": 1798212792000
+        },
+        "damir00lsjdjdj01": {
+          "points": 10,
+          "messages": 1,
+          "firstSeen": 1796467134091,
+          "lastSeen": 1796467134091,
+          "strikes": 0,
+          "watched": 10,
+          "lastStream": 1796462538000
+        },
+        "chodz1": {
+          "points": 23,
+          "messages": 11,
+          "firstSeen": 1796491585784,
+          "lastSeen": 1796492366194,
+          "strikes": 0,
+          "watched": 23,
+          "lastStream": 1796488639000
+        },
+        "toporike1": {
+          "points": 14,
+          "messages": 6,
+          "firstSeen": 1796491944398,
+          "lastSeen": 1796492160740,
+          "strikes": 0,
+          "watched": 14,
+          "lastStream": 1796488639000
+        },
+        "krohkaedi": {
+          "points": 15,
+          "messages": 6,
+          "firstSeen": 1796495509953,
+          "lastSeen": 1796495820868,
+          "strikes": 0,
+          "watched": 15,
+          "lastStream": 1796488639000
+        },
+        "bogdani2284868": {
+          "points": 203,
+          "messages": 123,
+          "firstSeen": 1796549109341,
+          "lastSeen": 1796836718356,
+          "strikes": 0,
+          "watched": 203,
+          "lastStream": 1796833162000
+        },
+        "xleba228": {
+          "points": 80,
+          "messages": 20,
+          "firstSeen": 1796549774189,
+          "lastSeen": 1796556868455,
+          "strikes": 0,
+          "watched": 80,
+          "lastStream": 1796548376000
+        },
+        "abobys42424242": {
+          "points": 29,
+          "messages": 18,
+          "firstSeen": 1796550547746,
+          "lastSeen": 1796551687978,
+          "strikes": 0,
+          "watched": 29,
+          "lastStream": 1796548376000
+        },
+        "yaytsoventrix": {
+          "points": 31,
+          "messages": 17,
+          "firstSeen": 1796552818068,
+          "lastSeen": 1796554052335,
+          "strikes": 0,
+          "watched": 31,
+          "lastStream": 1796548376000
+        },
+        "lasdlsaasas": {
+          "points": 10,
+          "messages": 5,
+          "firstSeen": 1796553825558,
+          "lastSeen": 1796553862854,
+          "strikes": 0,
+          "watched": 10,
+          "lastStream": 1796548376000
+        },
+        "masha5748": {
+          "points": 62,
+          "messages": 14,
+          "firstSeen": 1796554442324,
+          "lastSeen": 1797098919611,
+          "strikes": 0,
+          "watched": 62,
+          "lastStream": 1797098739000
+        },
+        "stroiteltipo": {
+          "points": 12,
+          "messages": 5,
+          "firstSeen": 1796555055189,
+          "lastSeen": 1796555171919,
+          "strikes": 0,
+          "watched": 12,
+          "lastStream": 1796548376000
+        },
+        "kaktys_yt_": {
+          "points": 15,
+          "messages": 4,
+          "firstSeen": 1796555720181,
+          "lastSeen": 1796555997669,
+          "strikes": 0,
+          "watched": 15,
+          "lastStream": 1796548376000
+        },
+        "adasnf": {
+          "points": 10,
+          "messages": 1,
+          "firstSeen": 1796575073421,
+          "lastSeen": 1796575073421,
+          "strikes": 0,
+          "watched": 10,
+          "lastStream": 1796573036000
+        },
+        "ne_smotri_my_ban": {
+          "points": 133,
+          "messages": 56,
+          "firstSeen": 1796578618360,
+          "lastSeen": 1797698975200,
+          "strikes": 0,
+          "watched": 133,
+          "lastStream": 1797696900000
+        },
+        "privet_xoroshiy_dryg": {
+          "points": 383,
+          "messages": 221,
+          "firstSeen": 1796579753487,
+          "lastSeen": 1798282952024,
+          "strikes": 1,
+          "watched": 383,
+          "lastStream": 1798275609000
+        },
+        "streamelements": {
+          "points": 197,
+          "messages": 21,
+          "firstSeen": 1796833180246,
+          "lastSeen": 1798275801083,
+          "strikes": 1,
+          "watched": 197,
+          "lastStream": 1798275609000
+        },
+        "famskar": {
+          "points": 11,
+          "messages": 3,
+          "firstSeen": 1796836121039,
+          "lastSeen": 1796836193764,
+          "strikes": 0,
+          "watched": 11,
+          "lastStream": 1796833162000
+        },
+        "skyler_384": {
+          "points": 183,
+          "messages": 84,
+          "firstSeen": 1796836592679,
+          "lastSeen": 1798218955437,
+          "strikes": 0,
+          "watched": 183,
+          "lastStream": 1798212792000
+        },
+        "tbdcvfhnfv": {
+          "points": 10,
+          "messages": 1,
+          "firstSeen": 1796836765206,
+          "lastSeen": 1796836765206,
+          "strikes": 0,
+          "watched": 10,
+          "lastStream": 1796833162000
+        },
+        "frhjbi": {
+          "points": 22,
+          "messages": 11,
+          "firstSeen": 1796837129092,
+          "lastSeen": 1796837872698,
+          "strikes": 0,
+          "watched": 22,
+          "lastStream": 1796833162000
+        },
+        "daniil136456": {
+          "points": 23,
+          "messages": 9,
+          "firstSeen": 1796921796171,
+          "lastSeen": 1796922556669,
+          "strikes": 0,
+          "watched": 23,
+          "lastStream": 1796921308000
+        },
+        "irl_goda": {
+          "points": 10,
+          "messages": 1,
+          "firstSeen": 1797000472011,
+          "lastSeen": 1797000472011,
+          "strikes": 0,
+          "watched": 10,
+          "lastStream": 1796998291000
+        },
+        "omen_crack": {
+          "points": 16,
+          "messages": 7,
+          "firstSeen": 1797610916737,
+          "lastSeen": 1797611256071,
+          "strikes": 0,
+          "watched": 16,
+          "lastStream": 1797606829000
+        },
+        "firik9": {
+          "points": 23,
+          "messages": 5,
+          "firstSeen": 1797611400202,
+          "lastSeen": 1798212148261,
+          "strikes": 0,
+          "watched": 23,
+          "lastStream": 1797606829000
+        },
+        "ziuuukhmhbbk": {
+          "points": 37,
+          "messages": 26,
+          "firstSeen": 1797672899744,
+          "lastSeen": 1797674559715,
+          "strikes": 0,
+          "watched": 37,
+          "lastStream": 1797668673000
+        },
+        "jermain676767": {
+          "points": 10,
+          "messages": 1,
+          "firstSeen": 1797673188937,
+          "lastSeen": 1797673188937,
+          "strikes": 0,
+          "watched": 10,
+          "lastStream": 1797668673000
+        },
+        "211928383372": {
+          "points": 38,
+          "messages": 12,
+          "firstSeen": 1797673681759,
+          "lastSeen": 1797698160766,
+          "strikes": 0,
+          "watched": 38,
+          "lastStream": 1797696900000
+        },
+        "tyuurs": {
+          "points": 28,
+          "messages": 23,
+          "firstSeen": 1797674994483,
+          "lastSeen": 1797676103420,
+          "strikes": 0,
+          "watched": 28,
+          "lastStream": 1797668673000
+        },
+        "fling3r": {
+          "points": 87,
+          "messages": 36,
+          "firstSeen": 1797677019213,
+          "lastSeen": 1798216371099,
+          "strikes": 0,
+          "watched": 87,
+          "lastStream": 1798212792000
+        },
+        "gazan7363": {
+          "points": 99,
+          "messages": 33,
+          "firstSeen": 1797758425430,
+          "lastSeen": 1797857486754,
+          "strikes": 0,
+          "watched": 99,
+          "lastStream": 1797852510000
+        },
+        "fdgsjjdgfsg2888": {
+          "points": 10,
+          "messages": 2,
+          "firstSeen": 1797758551745,
+          "lastSeen": 1797758585425,
+          "strikes": 0,
+          "watched": 10,
+          "lastStream": 1797757657000
+        },
+        "kartohka_moder": {
+          "points": 14,
+          "messages": 4,
+          "firstSeen": 1797760452555,
+          "lastSeen": 1797760645089,
+          "strikes": 0,
+          "watched": 14,
+          "lastStream": 1797757657000
+        },
+        "sdtrewx": {
+          "points": 19,
+          "messages": 2,
+          "firstSeen": 1797760558819,
+          "lastSeen": 1797761081862,
+          "strikes": 0,
+          "watched": 19,
+          "lastStream": 1797757657000
+        },
+        "dragonfarmer228": {
+          "points": 151,
+          "messages": 71,
+          "firstSeen": 1797764399821,
+          "lastSeen": 1798216975576,
+          "strikes": 0,
+          "watched": 151,
+          "lastStream": 1798212792000
+        },
+        "krytoi_mellstroy": {
+          "points": 10,
+          "messages": 2,
+          "firstSeen": 1797764904311,
+          "lastSeen": 1797764942659,
+          "strikes": 0,
+          "watched": 10,
+          "lastStream": 1797757657000
+        },
+        "nicolas_phl": {
+          "points": 10,
+          "messages": 1,
+          "firstSeen": 1797779973868,
+          "lastSeen": 1797779973868,
+          "strikes": 0,
+          "watched": 10,
+          "lastStream": 1797779343000
+        },
+        "xxxros26": {
+          "points": 10,
+          "messages": 1,
+          "firstSeen": 1797779990177,
+          "lastSeen": 1797779990177,
+          "strikes": 0,
+          "watched": 10,
+          "lastStream": 1797779343000
+        },
+        "gysifa": {
+          "points": 10,
+          "messages": 1,
+          "firstSeen": 1797780252035,
+          "lastSeen": 1797780252035,
+          "strikes": 0,
+          "watched": 10,
+          "lastStream": 1797779343000
+        },
+        "youtube_nosok574": {
+          "points": 10,
+          "messages": 1,
+          "firstSeen": 1797783343338,
+          "lastSeen": 1797783343338,
+          "strikes": 0,
+          "watched": 10,
+          "lastStream": 1797779343000
+        },
+        "meow_kot230": {
+          "points": 20,
+          "messages": 2,
+          "firstSeen": 1797784861218,
+          "lastSeen": 1797785973603,
+          "strikes": 0,
+          "watched": 20,
+          "lastStream": 1797783348000
+        },
+        "za_den21": {
+          "points": 55,
+          "messages": 37,
+          "firstSeen": 1797853623495,
+          "lastSeen": 1797856361021,
+          "strikes": 0,
+          "watched": 55,
+          "lastStream": 1797852510000
+        },
+        "tochka574": {
+          "points": 71,
+          "messages": 9,
+          "firstSeen": 1797853955570,
+          "lastSeen": 1798214810034,
+          "strikes": 0,
+          "watched": 71,
+          "lastStream": 1798212792000
+        },
+        "waylaydave2": {
+          "points": 10,
+          "messages": 1,
+          "firstSeen": 1797856059158,
+          "lastSeen": 1797856059158,
+          "strikes": 0,
+          "watched": 10,
+          "lastStream": 1797852510000
+        },
+        "bl1x1k1": {
+          "points": 21,
+          "messages": 3,
+          "firstSeen": 1797857721218,
+          "lastSeen": 1797858801590,
+          "strikes": 0,
+          "watched": 21,
+          "lastStream": 1797852510000
+        },
+        "dildo_ru": {
+          "points": 11,
+          "messages": 2,
+          "firstSeen": 1797858773095,
+          "lastSeen": 1797858791397,
+          "strikes": 0,
+          "watched": 11,
+          "lastStream": 1797852510000
+        },
+        "rilzzqol": {
+          "points": 13,
+          "messages": 3,
+          "firstSeen": 1798212255599,
+          "lastSeen": 1798212421559,
+          "strikes": 0,
+          "watched": 13,
+          "lastStream": 1798212104000
+        },
+        "evderp8w": {
+          "points": 42,
+          "messages": 23,
+          "firstSeen": 1798215490856,
+          "lastSeen": 1798217390511,
+          "strikes": 0,
+          "watched": 42,
+          "lastStream": 1798212792000
+        },
+        "24526262662": {
+          "points": 13,
+          "messages": 3,
+          "firstSeen": 1798218356597,
+          "lastSeen": 1798218572082,
+          "strikes": 0,
+          "watched": 13,
+          "lastStream": 1798212792000
+        },
+        "nanam_i01_": {
+          "points": 12,
+          "messages": 6,
+          "firstSeen": 1798275720866,
+          "lastSeen": 1798275808038,
+          "strikes": 0,
+          "watched": 12,
+          "lastStream": 1798275609000
+        },
+        "arbuzezb": {
+          "points": 38,
+          "messages": 8,
+          "firstSeen": 1798279256810,
+          "lastSeen": 1798282292776,
+          "strikes": 0,
+          "watched": 38,
+          "lastStream": 1798275609000
+        },
+        "qq_neliberal": {
+          "points": 11,
+          "messages": 4,
+          "firstSeen": 1798279724476,
+          "lastSeen": 1798279799825,
+          "strikes": 0,
+          "watched": 11,
+          "lastStream": 1798275609000
+        }
+      },
+      "quick": {
+        "users": {
+          "sdsdasdaaq": {
+            "banned": false,
+            "muted": false,
+            "until": 0,
+            "display": "sdsdasdaaq",
+            "commands": []
+          },
+          "trosalbos": {
+            "banned": false,
+            "muted": false,
+            "until": 0,
+            "display": "trosalbos",
+            "commands": [
+              "onlyfans"
+            ]
+          },
+          "drakobloxxer2": {
+            "banned": false,
+            "muted": false,
+            "until": 0,
+            "display": "drakobloxxer2",
+            "commands": []
+          },
+          "cblrh1k": {
+            "banned": false,
+            "muted": false,
+            "until": 0,
+            "display": "cblrh1k",
+            "commands": []
+          },
+          "drakabloxxer": {
+            "banned": false,
+            "muted": false,
+            "until": 0,
+            "display": "drakabloxxer",
+            "commands": []
+          },
+          "bimor_": {
+            "banned": false,
+            "muted": false,
+            "until": 0,
+            "display": "bimor_",
+            "commands": []
+          },
+          "mrnareszik": {
+            "banned": false,
+            "muted": false,
+            "until": 0,
+            "display": "mrnareszik",
+            "commands": []
+          },
+          "cmraman268": {
+            "banned": false,
+            "muted": false,
+            "until": 0,
+            "display": "cmraman268",
+            "commands": []
+          },
+          "glyt_stream": {
+            "banned": false,
+            "muted": false,
+            "until": 0,
+            "display": "glyt_stream",
+            "commands": []
+          },
+          "privet_xoroshiy_dryg": {
+            "banned": false,
+            "muted": false,
+            "until": 0,
+            "display": "PRIvEt_XoRoshIy_DRYg",
+            "commands": []
+          }
+        },
+        "updatedAt": 1797676132169
+      },
+      "responder": {
+        "enabled": true,
+        "model": "rosy",
+        "aggression": 0,
+        "elegance": 74,
+        "intelligence": 98,
+        "byName": true,
+        "policyAccepted": true,
+        "policyAcceptedAt": 1795187758769,
+        "policyId": "twitch-community-guidelines-2026-11",
+        "profanity": false
+      },
+      "giveaway": {
+        "active": false,
+        "keyword": "2",
+        "title": "по губам",
+        "winners": 1,
+        "subOnly": true,
+        "followerOnly": false,
+        "entries": [],
+        "startedAt": 1795345054477,
+        "endsAt": 1795345114477,
+        "finishedAt": 0,
+        "lastWinners": [],
+        "winnersHistory": [
+          {
+            "login": "drakabloxxer",
+            "display": "drakabloxxer",
+            "prize": "по губам",
+            "at": 1795890611613,
+            "mode": "randomizer"
+          },
+          {
+            "login": "drakabloxxer",
+            "display": "drakabloxxer",
+            "prize": "по губам",
+            "at": 1795885413624,
+            "mode": "randomizer"
+          },
+          {
+            "login": "bimor_",
+            "display": "bimor_",
+            "prize": "по губам",
+            "at": 1795884920201,
+            "mode": "roll"
+          },
+          {
+            "login": "kaka______kaka",
+            "display": "kaka______kaka",
+            "prize": "по губам",
+            "at": 1795884802287,
+            "mode": "roll"
+          },
+          {
+            "login": "sdsdasdaaq",
+            "display": "sdsdasdaaq",
+            "prize": "по губам",
+            "at": 1795884797935,
+            "mode": "roll"
+          },
+          {
+            "login": "drakabloxxer",
+            "display": "drakabloxxer",
+            "prize": "годли",
+            "at": 1795195976252,
+            "mode": "roll"
+          }
+        ],
+        "mode": "roll",
+        "rollAction": "word",
+        "speed": "slow",
+        "blocked": [],
+        "lastWinner": {
+          "login": "drakabloxxer",
+          "display": "drakabloxxer",
+          "at": 1795890611613,
+          "mode": "randomizer",
+          "rollAction": "random"
+        }
+      },
+      "chat": [
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "то есть стантить на мотоблоке ты не устаешь",
+          "at": 1798219728520,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "у тебя там по любому все в 1 файле функции поверх функций",
+          "at": 1798219908478,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "мм2 афкстрим",
+          "at": 1798220080512,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "1 онлайна",
+          "at": 1798220086020,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "го пвп",
+          "at": 1798220102670,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "157 оффлайна",
+          "at": 1798220166869,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "nfr gjik",
+          "at": 1798220232876,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "tak poshli",
+          "at": 1798220235537,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "sin kfv",
+          "at": 1798220241969,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "bigmac",
+          "at": 1798220250413,
+          "bot": false
+        },
+        {
+          "login": "streamelements",
+          "display": "StreamElements",
+          "text": "Miseven15 is now live! Streaming ROBLOX: ПАЦАНИ МИНЕ ОТАКУЮТ ХЛОПЦЫ  | !ку !iq !см !ник",
+          "at": 1798275389131,
+          "bot": false
+        },
+        {
+          "login": "drakabloxxer",
+          "display": "drakabloxxer",
+          "text": "взрывы твоего унитаза",
+          "at": 1798275681243,
+          "bot": false
+        },
+        {
+          "login": "drakabloxxer",
+          "display": "drakabloxxer",
+          "text": "ХАХАХА",
+          "at": 1798275682851,
+          "bot": false
+        },
+        {
+          "login": "drakabloxxer",
+          "display": "drakabloxxer",
+          "text": "по губам",
+          "at": 1798275685187,
+          "bot": false
+        },
+        {
+          "login": "nanam_i01_",
+          "display": "nanam_i01_",
+          "text": "при",
+          "at": 1798275720866,
+          "bot": false
+        },
+        {
+          "login": "drakabloxxer",
+          "display": "drakabloxxer",
+          "text": "по губам",
+          "at": 1798275741130,
+          "bot": false
+        },
+        {
+          "login": "drakabloxxer",
+          "display": "drakabloxxer",
+          "text": "губы",
+          "at": 1798275744719,
+          "bot": false
+        },
+        {
+          "login": "nanam_i01_",
+          "display": "nanam_i01_",
+          "text": "почему у тебя губа болит",
+          "at": 1798275753870,
+          "bot": false
+        },
+        {
+          "login": "drakabloxxer",
+          "display": "drakabloxxer",
+          "text": "ебанули",
+          "at": 1798275754577,
+          "bot": false
+        },
+        {
+          "login": "nanam_i01_",
+          "display": "nanam_i01_",
+          "text": "ема",
+          "at": 1798275771735,
+          "bot": false
+        },
+        {
+          "login": "nanam_i01_",
+          "display": "nanam_i01_",
+          "text": "у тож",
+          "at": 1798275778772,
+          "bot": false
+        },
+        {
+          "login": "nanam_i01_",
+          "display": "nanam_i01_",
+          "text": "ой",
+          "at": 1798275795209,
+          "bot": false
+        },
+        {
+          "login": "streamelements",
+          "display": "StreamElements",
+          "text": "Miseven15 is now live! Streaming ROBLOX: Бомбардиро кракадило  | !ку !iq !см !ник",
+          "at": 1798275801083,
+          "bot": false
+        },
+        {
+          "login": "nanam_i01_",
+          "display": "nanam_i01_",
+          "text": "го хоррор",
+          "at": 1798275808038,
+          "bot": false
+        },
+        {
+          "login": "drakabloxxer",
+          "display": "drakabloxxer",
+          "text": "покажи свой 100х уровень",
+          "at": 1798275812766,
+          "bot": false
+        },
+        {
+          "login": "drakabloxxer",
+          "display": "drakabloxxer",
+          "text": "10 онлайна без меня",
+          "at": 1798275936012,
+          "bot": false
+        },
+        {
+          "login": "drakabloxxer",
+          "display": "drakabloxxer",
+          "text": "как иишка называется?",
+          "at": 1798276190499,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "афк стрим как всегда",
+          "at": 1798276216754,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "тип гиперактивный",
+          "at": 1798276257099,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "всем похуй",
+          "at": 1798276296729,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "ну да наддо платить за труд на который ты тратишь калории чтобы поднять свои сардельки и нажать на кнопки",
+          "at": 1798276439020,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "типа оккупировали",
+          "at": 1798276482601,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "0 онлайна",
+          "at": 1798276501307,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "афк стрим",
+          "at": 1798276510468,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "подошел к окну уже отдышка",
+          "at": 1798276575908,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "тип от  корсара 1 в штаны отложил",
+          "at": 1798276616015,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "афк",
+          "at": 1798276668866,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "а я думал это ты обосрался",
+          "at": 1798276701634,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "такой же звук просто когда ты в туалет заходишь во дворе",
+          "at": 1798276713203,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "всемирно неизвестный мессенджер",
+          "at": 1798276741501,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "по первому каналу покажут обнову в твоем мессенджере?",
+          "at": 1798276761957,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "ты сам такто потребитель семени",
+          "at": 1798276807579,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "на что оно надеется",
+          "at": 1798276857001,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "газанюх",
+          "at": 1798276919311,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "твой ии слоп никому не нжен",
+          "at": 1798276931008,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "на твоих данных зарабатывает",
+          "at": 1798276950247,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "там телеметрия",
+          "at": 1798276977684,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "как и твой браузер опера гх",
+          "at": 1798276991660,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "я не пользуюсь тором на повседневе",
+          "at": 1798277036522,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "геко намного лучше хромиума",
+          "at": 1798277079088,
+          "bot": false
+        },
+        {
+          "login": "ky1soq",
+          "display": "Ky1soq",
+          "text": "мисевен любит сосать член",
+          "at": 1798277086404,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "ты будто так не делаешь",
+          "at": 1798277117082,
+          "bot": false
+        },
+        {
+          "login": "ky1soq",
+          "display": "Ky1soq",
+          "text": "так тебя срут хотя твоей жопой пользуются",
+          "at": 1798277201007,
+          "bot": false
+        },
+        {
+          "login": "ky1soq",
+          "display": "Ky1soq",
+          "text": "у тебя из фанатов 1 человек это твой отчим",
+          "at": 1798277240061,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "как же оно пытается опровдаться длительностью стрима",
+          "at": 1798277240662,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "еще свой возвраст приписывает",
+          "at": 1798277253836,
+          "bot": false
+        },
+        {
+          "login": "ky1soq",
+          "display": "Ky1soq",
+          "text": "после школы приходит сосать член",
+          "at": 1798277302275,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "@Ky1soq калории добирает",
+          "at": 1798277316446,
+          "bot": false
+        },
+        {
+          "login": "ky1soq",
+          "display": "Ky1soq",
+          "text": "афываыфавыфИДИыфаыфаНАвфыаыфаСВО",
+          "at": 1798277367239,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "ну семя же ты потреблять любишь это исключение?",
+          "at": 1798277373238,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "ты газанюх типо,",
+          "at": 1798277430718,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "го пвп чсв",
+          "at": 1798277498224,
+          "bot": false
+        },
+        {
+          "login": "ky1soq",
+          "display": "Ky1soq",
+          "text": "ели как убивает ребенка который играет на лего носом",
+          "at": 1798277498267,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "как этому существу выпал шерифф",
+          "at": 1798277522954,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "у тебя косоглазие?",
+          "at": 1798277558857,
+          "bot": false
+        },
+        {
+          "login": "ky1soq",
+          "display": "Ky1soq",
+          "text": "#мамасисисевенадающия",
+          "at": 1798277574606,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "замутилось типо анонимное",
+          "at": 1798277595105,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "типа просто попросили прочистить толчок",
+          "at": 1798277620647,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "заказ в кфс делает",
+          "at": 1798277666031,
+          "bot": false
+        },
+        {
+          "login": "kotiki_lychshie",
+          "display": "kotiki_lychshie",
+          "text": "привет KonCha",
+          "at": 1798277709408,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "типа в туалете забомбили",
+          "at": 1798277721610,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "корсарами",
+          "at": 1798277725301,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "обнови свой туз в новом годду",
+          "at": 1798277741649,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "как же оно боится за пистолет",
+          "at": 1798277756826,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "кое как убил ребенка который впервые взял в руки телефон",
+          "at": 1798277794856,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "завозик",
+          "at": 1798277864114,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "насри себе на лицо",
+          "at": 1798277872626,
+          "bot": false
+        },
+        {
+          "login": "kotiki_lychshie",
+          "display": "kotiki_lychshie",
+          "text": "почему ты от песта не отходишь.. вот так видимо и думают кемперы когда нюхают пистолеты. По ним никто не попадет WhoaFace :)",
+          "at": 1798277879166,
+          "bot": false
+        },
+        {
+          "login": "kotiki_lychshie",
+          "display": "kotiki_lychshie",
+          "text": "да блять, отошел бы",
+          "at": 1798277952838,
+          "bot": false
+        },
+        {
+          "login": "kotiki_lychshie",
+          "display": "kotiki_lychshie",
+          "text": "ДА ЯНЕ БОТ",
+          "at": 1798277955223,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "го пвп",
+          "at": 1798277975027,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "на мотоблоках",
+          "at": 1798277978404,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "а ты когдда на туалете сидишь представляешь что ты стантишь?",
+          "at": 1798278004961,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "афк стрим",
+          "at": 1798278079866,
+          "bot": false
+        },
+        {
+          "login": "x2benl",
+          "display": "x2benl",
+          "text": "Привет Дон Дон гандон",
+          "at": 1798278157842,
+          "bot": false
+        },
+        {
+          "login": "x2benl",
+          "display": "x2benl",
+          "text": "@boombot Ты чо ахуел пёс",
+          "at": 1798278225886,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "@boombot сьеби отсюда",
+          "at": 1798278274053,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "@miseven15 выйжи со стрима",
+          "at": 1798278300338,
+          "bot": false
+        },
+        {
+          "login": "drakabloxxer",
+          "display": "drakabloxxer",
+          "text": "мотоблоке",
+          "at": 1798278355721,
+          "bot": false
+        },
+        {
+          "login": "drakabloxxer",
+          "display": "drakabloxxer",
+          "text": "у тебя его нет даже",
+          "at": 1798278360296,
+          "bot": false
+        },
+        {
+          "login": "kotiki_lychshie",
+          "display": "kotiki_lychshie",
+          "text": "я адекватная :|  надеюсь?",
+          "at": 1798278365492,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "я в отличии тебя не заканчивал курсы по бургер кингу",
+          "at": 1798278379459,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "у меня хотя бы какой то транспорт есть",
+          "at": 1798278445195,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "трактор не считается",
+          "at": 1798278485291,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "добейся хотя бы 300кг для начала",
+          "at": 1798278497993,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "поставь рекорд по количеству поддбородков",
+          "at": 1798278513026,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "конкуренцию составь",
+          "at": 1798278547184,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "я видел твои сардельки на ирле",
+          "at": 1798278573631,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "амонгасы",
+          "at": 1798278577702,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "а типо у тебя распределение веса как у женщин?",
+          "at": 1798278616575,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "жира",
+          "at": 1798278621102,
+          "bot": false
+        },
+        {
+          "login": "kotiki_lychshie",
+          "display": "kotiki_lychshie",
+          "text": "можно пожалуйста тим на один раз?  я соберу монетки и умру. собери пест",
+          "at": 1798278665772,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "поиграй на фиолетовых струнах",
+          "at": 1798278668832,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "ну да у тебя там жировая масса мощная",
+          "at": 1798278682646,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "на вес не смотрите он жиром силен",
+          "at": 1798278735178,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "в постели?",
+          "at": 1798278799672,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "так пошли выйдем",
+          "at": 1798278822090,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "подьедь к пензенской области я подьеду на мотоблоке",
+          "at": 1798278849577,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "ты же в перми рядом",
+          "at": 1798278865738,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "а пермь на западе или востоке",
+          "at": 1798278927037,
+          "bot": false
+        },
+        {
+          "login": "kotiki_lychshie",
+          "display": "kotiki_lychshie",
+          "text": "убей меня последней пожалуйсста, я соберу монетки",
+          "at": 1798278985544,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "ты в хохловке живешь?",
+          "at": 1798279015906,
+          "bot": false
+        },
+        {
+          "login": "privet_xoroshiy_dryg",
+          "display": "PRIvEt_XoRoshIy_DRYg",
+          "text": "В общем ты ебанашка",
+          "at": 1798279091607,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "скинь фото улицы и время в какое фото сделал",
+          "at": 1798279120228,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "когда ирл",
+          "at": 1798279151752,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "а зач ты записи удалил",
+          "at": 1798279169717,
+          "bot": false
+        },
+        {
+          "login": "privet_xoroshiy_dryg",
+          "display": "PRIvEt_XoRoshIy_DRYg",
+          "text": "Как расшифровывается ирл",
+          "at": 1798279197590,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "у тебя на мазде номер 159?",
+          "at": 1798279206922,
+          "bot": false
+        },
+        {
+          "login": "privet_xoroshiy_dryg",
+          "display": "PRIvEt_XoRoshIy_DRYg",
+          "text": "А буква и",
+          "at": 1798279214992,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "а номер какой",
+          "at": 1798279222826,
+          "bot": false
+        },
+        {
+          "login": "privet_xoroshiy_dryg",
+          "display": "PRIvEt_XoRoshIy_DRYg",
+          "text": "Пукай в микро",
+          "at": 1798279246901,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "скажи номер машины я скину голды в стандофе",
+          "at": 1798279252858,
+          "bot": false
+        },
+        {
+          "login": "arbuzezb",
+          "display": "arbuzezb",
+          "text": "!ник",
+          "at": 1798279256810,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "ты в култаево?",
+          "at": 1798279387233,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "ты в троице?",
+          "at": 1798279453302,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "ты в мостовой?",
+          "at": 1798279489347,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "у тебя речка рядом?",
+          "at": 1798279509121,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "ты в краснокамске?",
+          "at": 1798279559623,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "ты в жебреях?",
+          "at": 1798279640781,
+          "bot": false
+        },
+        {
+          "login": "qq_neliberal",
+          "display": "qq_neliberal",
+          "text": "@Optimus1412_ ку! Можешь пожалуйста зайти и оценить мою игру которую я сам делаю, она официально выходит через 12 дней, мне нужно знать какие баги есть в игре ну и в целом мнение о ней. Если да то зайди на нее по нику MOGGKAYO Игра называется Новоселье рп [зима]",
+          "at": 1798279724476,
+          "bot": false
+        },
+        {
+          "login": "qq_neliberal",
+          "display": "qq_neliberal",
+          "text": "опять не тот",
+          "at": 1798279730218,
+          "bot": false
+        },
+        {
+          "login": "qq_neliberal",
+          "display": "qq_neliberal",
+          "text": "@Miseven15 @Optimus1412_ ку! Можешь пожалуйста зайти и оценить мою игру которую я сам делаю, она официально выходит через 12 дней, мне нужно знать какие баги есть в игре ну и в целом мнение о ней. Если да то зайди на нее по нику MOGGKAYO Игра называется Новоселье рп [зима]",
+          "at": 1798279733072,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "ты рядом с Бродовским трактом?",
+          "at": 1798279741435,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "ты в быковке?",
+          "at": 1798279791394,
+          "bot": false
+        },
+        {
+          "login": "qq_neliberal",
+          "display": "qq_neliberal",
+          "text": "цц жалко",
+          "at": 1798279799825,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "ты Канабеково",
+          "at": 1798279835134,
+          "bot": false
+        },
+        {
+          "login": "privet_xoroshiy_dryg",
+          "display": "PRIvEt_XoRoshIy_DRYg",
+          "text": "Какого числа у тебя др",
+          "at": 1798279839533,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "или козлах",
+          "at": 1798279844140,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "косогор",
+          "at": 1798279896657,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "плишек",
+          "at": 1798279921349,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "у тебя речка ряддом?",
+          "at": 1798279959304,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "ты новые ляды проезжаешь?",
+          "at": 1798280055680,
+          "bot": false
+        },
+        {
+          "login": "arbuzezb",
+          "display": "arbuzezb",
+          "text": "Я могу дать ссылку на тт мод,там можно снимать видео",
+          "at": 1798280112207,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "закуп в кфс на 5кк",
+          "at": 1798280140430,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "да ты и неизменился",
+          "at": 1798280161219,
+          "bot": false
+        },
+        {
+          "login": "arbuzezb",
+          "display": "arbuzezb",
+          "text": "!см",
+          "at": 1798280230766,
+          "bot": false
+        },
+        {
+          "login": "arbuzezb",
+          "display": "arbuzezb",
+          "text": "!iq",
+          "at": 1798280246018,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "ты по екатеринбурской трассе в школу едешь?",
+          "at": 1798280250109,
+          "bot": false
+        },
+        {
+          "login": "arbuzezb",
+          "display": "arbuzezb",
+          "text": "Нет,67 айкью",
+          "at": 1798280257612,
+          "bot": false
+        },
+        {
+          "login": "arbuzezb",
+          "display": "arbuzezb",
+          "text": "!ку",
+          "at": 1798280276368,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "ты в сторону екатеринбурга едешь когда в город заезжаешь?",
+          "at": 1798280347334,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "ты сколько в город едешь по вермени",
+          "at": 1798280455049,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "у тебя друзья в болоте плавают?",
+          "at": 1798280536944,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "или напарники по кфс",
+          "at": 1798280545185,
+          "bot": false
+        },
+        {
+          "login": "arbuzezb",
+          "display": "arbuzezb",
+          "text": "Я могу с тобой дружить,если ты не против",
+          "at": 1798280566271,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "так у тебя же девушка в роблоксе",
+          "at": 1798280601945,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "так ты кукич же",
+          "at": 1798280645349,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "ты типо трансгенер",
+          "at": 1798280659134,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "ты за сбор навоза в своей комнате сколько получаешь",
+          "at": 1798280731695,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "когда стрим у тебя будет на бонгакамсе",
+          "at": 1798280817533,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "добавь шкалу прогресса веса на стрим",
+          "at": 1798280880701,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "заказ в кфс",
+          "at": 1798280925801,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "на трасее еще",
+          "at": 1798280932651,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "как справиться с панической атакой в яйце",
+          "at": 1798281258532,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "как на фон говорилка подойдет",
+          "at": 1798281578955,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "корсар 1 у типа",
+          "at": 1798281736694,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "ты бы еще чесночки бы купидл",
+          "at": 1798281748250,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "купи корсар 8 хотя бы",
+          "at": 1798281785637,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "там рублей 100 за штуку",
+          "at": 1798281811182,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "у тебя рас?",
+          "at": 1798282017738,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "у тебя аутизм",
+          "at": 1798282059582,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "3 отзыва на плеерке у типа",
+          "at": 1798282120126,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "странно что положительные",
+          "at": 1798282130891,
+          "bot": false
+        },
+        {
+          "login": "privet_xoroshiy_dryg",
+          "display": "PRIvEt_XoRoshIy_DRYg",
+          "text": "Потрогай мою машонку, у меня рак легкий 3 степени и мне хочется эту последнюю мечту",
+          "at": 1798282142382,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "ты потребитель фаст фуда",
+          "at": 1798282179637,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "ну я хотя бы не скрываю",
+          "at": 1798282202629,
+          "bot": false
+        },
+        {
+          "login": "privet_xoroshiy_dryg",
+          "display": "PRIvEt_XoRoshIy_DRYg",
+          "text": "Кто такой потребитель",
+          "at": 1798282220140,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "афк стрим мм2",
+          "at": 1798282225339,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "ты создаешь максимум фекалии",
+          "at": 1798282271178,
+          "bot": false
+        },
+        {
+          "login": "pelnehka228",
+          "display": "pelnehka228",
+          "text": "А я на башне",
+          "at": 1798282292296,
+          "bot": false
+        },
+        {
+          "login": "arbuzezb",
+          "display": "arbuzezb",
+          "text": "Твой стрим крутой,не офай",
+          "at": 1798282292776,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "газанюх",
+          "at": 1798282308865,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "свою жизнь спел",
+          "at": 1798282354086,
+          "bot": false
+        },
+        {
+          "login": "privet_xoroshiy_dryg",
+          "display": "PRIvEt_XoRoshIy_DRYg",
+          "text": "Кто такое спуки",
+          "at": 1798282359237,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "навоз убрать надо типу",
+          "at": 1798282366967,
+          "bot": false
+        },
+        {
+          "login": "privet_xoroshiy_dryg",
+          "display": "PRIvEt_XoRoshIy_DRYg",
+          "text": "Я не видел спуки",
+          "at": 1798282402969,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "биографию прочитал типа",
+          "at": 1798282419374,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "даун это тебе кфс приехало",
+          "at": 1798282479338,
+          "bot": false
+        },
+        {
+          "login": "privet_xoroshiy_dryg",
+          "display": "PRIvEt_XoRoshIy_DRYg",
+          "text": "Аставил зрителей без внимания",
+          "at": 1798282607022,
+          "bot": false
+        },
+        {
+          "login": "privet_xoroshiy_dryg",
+          "display": "PRIvEt_XoRoshIy_DRYg",
+          "text": "Афк герой",
+          "at": 1798282613235,
+          "bot": false
+        },
+        {
+          "login": "privet_xoroshiy_dryg",
+          "display": "PRIvEt_XoRoshIy_DRYg",
+          "text": "Реально кфс",
+          "at": 1798282647800,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "потрогал жир",
+          "at": 1798282660591,
+          "bot": false
+        },
+        {
+          "login": "trosalbos",
+          "display": "trosalbos",
+          "text": "ты скулы накачал когда минет делал?",
+          "at": 1798282691318,
+          "bot": false
+        },
+        {
+          "login": "privet_xoroshiy_dryg",
+          "display": "PRIvEt_XoRoshIy_DRYg",
+          "text": "@trosalbos Минет маме она транс",
+          "at": 1798282803211,
+          "bot": false
+        },
+        {
+          "login": "privet_xoroshiy_dryg",
+          "display": "PRIvEt_XoRoshIy_DRYg",
+          "text": "Бабочка звонит",
+          "at": 1798282822113,
+          "bot": false
+        },
+        {
+          "login": "privet_xoroshiy_dryg",
+          "display": "PRIvEt_XoRoshIy_DRYg",
+          "text": "Твой дядя тебе куни делал",
+          "at": 1798282896586,
+          "bot": false
+        },
+        {
+          "login": "privet_xoroshiy_dryg",
+          "display": "PRIvEt_XoRoshIy_DRYg",
+          "text": "Съебался",
+          "at": 1798282915538,
+          "bot": false
+        },
+        {
+          "login": "privet_xoroshiy_dryg",
+          "display": "PRIvEt_XoRoshIy_DRYg",
+          "text": "Твой папа",
+          "at": 1798282925149,
+          "bot": false
+        },
+        {
+          "login": "privet_xoroshiy_dryg",
+          "display": "PRIvEt_XoRoshIy_DRYg",
+          "text": "Сын хуйни",
+          "at": 1798282930965,
+          "bot": false
+        },
+        {
+          "login": "privet_xoroshiy_dryg",
+          "display": "PRIvEt_XoRoshIy_DRYg",
+          "text": "Вчерашня перхоть",
+          "at": 1798282952024,
+          "bot": false
+        }
+      ],
+      "poll": {
+        "active": false,
+        "question": "",
+        "options": [],
+        "voters": {},
+        "startedAt": 0,
+        "endsAt": 0,
+        "finishedAt": 0,
+        "result": ""
+      },
+      "stats": {
+        "messages": 5945,
+        "commands": 48,
+        "deleted": 121,
+        "timeouts": 108,
+        "startedAt": 1794237275307,
+        "first": {
+          "login": "drakabloxxer",
+          "display": "drakabloxxer",
+          "at": 1798275681243,
+          "day": "2026-12-26",
+          "streamAt": 1798275609000
+        }
+      },
+      "activity": [
+        {
+          "at": 1798290509093,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290511098,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290511100,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290513115,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290513116,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290515131,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290515133,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290517138,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290517139,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290519142,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290519143,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290521154,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290521155,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290523159,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290523161,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290525174,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290525176,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290527178,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290527179,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290529196,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290529197,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290531212,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290531214,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290533228,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290533229,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290535234,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290535235,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290537247,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290537248,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290539251,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290539253,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290541266,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290541268,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290543273,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290543275,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290545278,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290545279,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290547293,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290547295,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290549306,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290549307,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290551318,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290551320,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290553325,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290553326,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290555328,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290555329,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290557338,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290557339,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290559351,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290559352,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290561355,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290561356,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290563369,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290563370,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290565375,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290565376,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290567391,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290567393,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290569408,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290569410,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290571427,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290571429,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290573440,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290573441,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290575453,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290575455,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290577459,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290577461,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290579463,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290579464,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290581466,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290581468,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290583478,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290583479,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290585481,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290585482,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290587495,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290587497,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290589499,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290589500,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290591512,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290591513,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290593528,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290593529,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290595544,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290595545,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290597549,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290597550,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290599563,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290599564,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290601571,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290601572,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290603588,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290603590,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290605593,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290605594,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290607604,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290607605,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290609621,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290609622,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290611626,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290611627,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290613630,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290613631,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290615639,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290615640,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290617645,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290617647,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290619651,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290619652,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290621668,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290621669,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290623685,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290623686,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290625698,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290625700,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290627701,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290627702,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290629717,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290629718,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290631720,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290631721,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290633735,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290633737,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290635748,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290635750,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290637761,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290637763,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290639779,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290639780,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290641783,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290641784,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290643788,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290643790,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290645792,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290645793,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290647795,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290647797,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290649800,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290649801,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290651806,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290651807,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290653824,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290653825,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290655838,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290655839,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290657852,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290657853,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290659863,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290659864,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290661871,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290661872,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290663879,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290663880,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290665895,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290665897,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290667899,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290667900,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290669909,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290669910,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290671927,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290671928,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290673943,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290673944,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290675960,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290675962,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290677977,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290677978,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290679991,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290679992,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290681995,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290681996,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290684003,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290684005,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290686010,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290686011,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290688021,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290688022,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290690039,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290690040,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290692051,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290692052,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290694066,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290694068,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290696077,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290696079,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290698089,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290698091,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290700092,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290700093,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290702097,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290702099,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290704115,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290704116,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290706132,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290706133,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290708148,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290708149,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290710153,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290710154,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290712158,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290712160,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290714166,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290714167,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290716183,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290716184,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290718193,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290718195,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290720202,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290720203,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290722216,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290722217,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290724227,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290724228,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290726231,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290726232,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290728246,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290728247,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290730249,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290730251,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290732256,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290732257,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290734271,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290734272,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290736285,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290736286,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290738289,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290738290,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290740296,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290740298,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290742312,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290742314,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290744327,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290744329,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290746337,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290746338,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290748352,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290748353,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290750366,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290750368,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290752370,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290752371,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290754377,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290754378,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290756394,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290756395,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290758411,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290758412,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290760422,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290760423,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290762434,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290762435,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290764437,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290764438,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290766455,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290766456,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290768457,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290768459,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290770475,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290770477,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290772488,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290772490,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290774502,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290774503,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290776508,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290776509,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290778522,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290778523,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290780534,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290780535,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290782536,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290782537,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290784551,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290784553,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290786567,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290786569,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290788576,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290788578,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290790579,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290790581,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290792585,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290792586,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290794600,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290794601,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290796618,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290796619,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290798633,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290798634,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290800641,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290800642,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290802644,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290802645,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290804661,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290804663,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290806674,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290806676,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290808677,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        },
+        {
+          "at": 1798290808678,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "соединение закрыто, переподключение через 2 с"
+        },
+        {
+          "at": 1798290848545,
+          "channel": "miseven15",
+          "kind": "system",
+          "text": "подключаюсь как boombot к #miseven15"
+        }
+      ],
+      "packCode": "469831",
+      "downloadedPacks": []
+    },
+    "bad": {
+      "createdAt": 1794595014817,
+      "settings": {
+        "prefix": "!",
+        "botName": "Boombot",
+        "pointsName": "байты",
+        "pointsPerMinute": 1,
+        "announceFollows": true,
+        "announceSubs": true,
+        "announceRaids": true,
+        "joinMessage": "",
+        "replyToUser": false,
+        "moderation": {
+          "enabled": true,
+          "caps": {
+            "enabled": true,
+            "percent": 70,
+            "minLength": 12,
+            "action": "timeout",
+            "duration": 600
+          },
+          "links": {
+            "enabled": true,
+            "action": "delete",
+            "whitelist": [
+              "twitch.tv",
+              "clips.twitch.tv",
+              "youtube.com",
+              "youtu.be"
+            ]
+          },
+          "symbols": {
+            "enabled": true,
+            "percent": 60,
+            "minLength": 10,
+            "action": "delete"
+          },
+          "repetition": {
+            "enabled": true,
+            "minLength": 12,
+            "maxRepeat": 4,
+            "action": "delete"
+          },
+          "emotes": {
+            "enabled": true,
+            "max": 8,
+            "action": "delete"
+          },
+          "mentions": {
+            "enabled": true,
+            "max": 4,
+            "action": "delete"
+          },
+          "words": [],
+          "strikes": {
+            "enabled": true,
+            "timeoutAt": 1,
+            "timeout": 900,
+            "banAfter": 3
+          }
+        },
+        "timers": {
+          "enabled": true,
+          "minLines": 5
+        },
+        "daily": {
+          "enabled": true,
+          "amount": 100
+        },
+        "audience": {
+          "enabled": true,
+          "join": {
+            "enabled": true,
+            "message": "Новый пользователь на моём стриме ({user})",
+            "delay": 5
+          },
+          "leave": {
+            "enabled": false,
+            "message": "Пользователь решил покинуть мой канал ({user})"
+          },
+          "effect": {
+            "enabled": false,
+            "photoUrl": "",
+            "audioUrl": "",
+            "caption": "приветствую на моем канале !",
+            "captionColor": "#ffffff",
+            "playSec": 5,
+            "fadeSec": 2,
+            "volume": 100,
+            "photoLibrary": [],
+            "audioLibrary": []
+          }
+        }
+      },
+      "commands": [],
+      "timers": [
+        {
+          "id": "t1",
+          "text": "Не забывай пить воду и разминаться 💙",
+          "intervalMin": 20,
+          "minLines": 10,
+          "enabled": true,
+          "lines": 0,
+          "lastAt": 0
+        },
+        {
+          "id": "t2",
+          "text": "Команды бота: !commands · баллы: !points · опросы: !poll · розыгрыши: !giveaway",
+          "intervalMin": 20,
+          "minLines": 10,
+          "enabled": true,
+          "lines": 0,
+          "lastAt": 0
+        }
+      ],
+      "users": {},
+      "quick": {
+        "users": {},
+        "updatedAt": 0
+      },
+      "responder": {
+        "enabled": false,
+        "model": "",
+        "aggression": 50,
+        "elegance": 50,
+        "intelligence": 50,
+        "byName": false,
+        "policyAccepted": false,
+        "policyAcceptedAt": 0,
+        "policyId": "",
+        "profanity": false
+      },
+      "giveaway": {
+        "active": false,
+        "keyword": "",
+        "title": "",
+        "winners": 1,
+        "subOnly": false,
+        "followerOnly": false,
+        "entries": [],
+        "startedAt": 0,
+        "endsAt": 0,
+        "finishedAt": 0,
+        "lastWinners": [],
+        "winnersHistory": [],
+        "mode": "wheel",
+        "rollAction": "random",
+        "speed": "slow",
+        "blocked": [],
+        "lastWinner": null
+      },
+      "chat": [],
+      "poll": {
+        "active": false,
+        "question": "",
+        "options": [],
+        "voters": {},
+        "startedAt": 0,
+        "endsAt": 0,
+        "finishedAt": 0,
+        "result": ""
+      },
+      "stats": {
+        "messages": 0,
+        "commands": 0,
+        "deleted": 0,
+        "timeouts": 0,
+        "startedAt": 1794595014817,
+        "first": null
+      },
+      "activity": [],
+      "packCode": "",
+      "downloadedPacks": []
+    },
+    "u_gfvbdhkjugfsdkjb67": {
+      "createdAt": 1794943839668,
+      "settings": {
+        "prefix": "!",
+        "botName": "Boombot",
+        "pointsName": "байты",
+        "pointsPerMinute": 1,
+        "announceFollows": true,
+        "announceSubs": true,
+        "announceRaids": true,
+        "joinMessage": "",
+        "replyToUser": false,
+        "moderation": {
+          "enabled": true,
+          "caps": {
+            "enabled": true,
+            "percent": 70,
+            "minLength": 12,
+            "action": "timeout",
+            "duration": 600
+          },
+          "links": {
+            "enabled": true,
+            "action": "delete",
+            "whitelist": [
+              "twitch.tv",
+              "clips.twitch.tv",
+              "youtube.com",
+              "youtu.be"
+            ]
+          },
+          "symbols": {
+            "enabled": true,
+            "percent": 60,
+            "minLength": 10,
+            "action": "delete"
+          },
+          "repetition": {
+            "enabled": true,
+            "minLength": 12,
+            "maxRepeat": 4,
+            "action": "delete"
+          },
+          "emotes": {
+            "enabled": true,
+            "max": 8,
+            "action": "delete"
+          },
+          "mentions": {
+            "enabled": true,
+            "max": 4,
+            "action": "delete"
+          },
+          "words": [],
+          "strikes": {
+            "enabled": true,
+            "timeoutAt": 1,
+            "timeout": 900,
+            "banAfter": 3
+          }
+        },
+        "timers": {
+          "enabled": true,
+          "minLines": 5
+        },
+        "daily": {
+          "enabled": true,
+          "amount": 100
+        },
+        "audience": {
+          "enabled": true,
+          "join": {
+            "enabled": true,
+            "message": "Новый пользователь на моём стриме ({user})",
+            "delay": 5
+          },
+          "leave": {
+            "enabled": false,
+            "message": "Пользователь решил покинуть мой канал ({user})"
+          },
+          "effect": {
+            "enabled": false,
+            "photoUrl": "",
+            "audioUrl": "",
+            "caption": "приветствую на моем канале !",
+            "captionColor": "#ffffff",
+            "playSec": 5,
+            "fadeSec": 2,
+            "volume": 100,
+            "photoLibrary": [],
+            "audioLibrary": []
+          }
+        }
+      },
+      "commands": [],
+      "timers": [
+        {
+          "id": "t1",
+          "text": "Не забывай пить воду и разминаться 💙",
+          "intervalMin": 20,
+          "minLines": 10,
+          "enabled": true,
+          "lines": 0,
+          "lastAt": 0
+        },
+        {
+          "id": "t2",
+          "text": "Команды бота: !commands · баллы: !points · опросы: !poll · розыгрыши: !giveaway",
+          "intervalMin": 20,
+          "minLines": 10,
+          "enabled": true,
+          "lines": 0,
+          "lastAt": 0
+        }
+      ],
+      "users": {},
+      "quick": {
+        "users": {},
+        "updatedAt": 1795032417148
+      },
+      "responder": {
+        "enabled": false,
+        "model": "rosy",
+        "aggression": 50,
+        "elegance": 50,
+        "intelligence": 50,
+        "byName": false,
+        "policyAccepted": false,
+        "policyAcceptedAt": 0,
+        "policyId": "",
+        "profanity": false
+      },
+      "giveaway": {
+        "active": false,
+        "keyword": "",
+        "title": "",
+        "winners": 1,
+        "subOnly": false,
+        "followerOnly": false,
+        "entries": [],
+        "startedAt": 0,
+        "endsAt": 0,
+        "finishedAt": 0,
+        "lastWinners": [],
+        "winnersHistory": [],
+        "mode": "wheel",
+        "rollAction": "random",
+        "speed": "slow",
+        "blocked": [],
+        "lastWinner": null
+      },
+      "chat": [],
+      "poll": {
+        "active": false,
+        "question": "",
+        "options": [],
+        "voters": {},
+        "startedAt": 0,
+        "endsAt": 0,
+        "finishedAt": 0,
+        "result": ""
+      },
+      "stats": {
+        "messages": 0,
+        "commands": 0,
+        "deleted": 0,
+        "timeouts": 0,
+        "startedAt": 1794943839668,
+        "first": null
+      },
+      "activity": [],
+      "packCode": "551791",
+      "downloadedPacks": []
+    }
+  },
+  "streamStats": {
+    "points": [
+      {
+        "at": 1795856400000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 2
+      },
+      {
+        "at": 1795857300000,
+        "joined": 2,
+        "left": 1,
+        "viewers": 4
+      },
+      {
+        "at": 1795858200000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 4
+      },
+      {
+        "at": 1795859100000,
+        "joined": 1,
+        "left": 0,
+        "viewers": 3
+      },
+      {
+        "at": 1795860000000,
+        "joined": 1,
+        "left": 1,
+        "viewers": 4
+      },
+      {
+        "at": 1795860900000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 3
+      },
+      {
+        "at": 1795861800000,
+        "joined": 2,
+        "left": 0,
+        "viewers": 7
+      },
+      {
+        "at": 1795862700000,
+        "joined": 1,
+        "left": 0,
+        "viewers": 5
+      },
+      {
+        "at": 1795863600000,
+        "joined": 1,
+        "left": 0,
+        "viewers": 6
+      },
+      {
+        "at": 1795864500000,
+        "joined": 3,
+        "left": 2,
+        "viewers": 8
+      },
+      {
+        "at": 1795865400000,
+        "joined": 1,
+        "left": 0,
+        "viewers": 6
+      },
+      {
+        "at": 1795866300000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 3
+      },
+      {
+        "at": 1795879800000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 3
+      },
+      {
+        "at": 1795880700000,
+        "joined": 2,
+        "left": 1,
+        "viewers": 5
+      },
+      {
+        "at": 1795881600000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 6
+      },
+      {
+        "at": 1795882500000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 4
+      },
+      {
+        "at": 1795883400000,
+        "joined": 6,
+        "left": 5,
+        "viewers": 6
+      },
+      {
+        "at": 1795884300000,
+        "joined": 9,
+        "left": 4,
+        "viewers": 9
+      },
+      {
+        "at": 1795885200000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 10
+      },
+      {
+        "at": 1795886100000,
+        "joined": 3,
+        "left": 1,
+        "viewers": 9
+      },
+      {
+        "at": 1795887000000,
+        "joined": 1,
+        "left": 0,
+        "viewers": 7
+      },
+      {
+        "at": 1795887900000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 6
+      },
+      {
+        "at": 1795943700000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 2
+      },
+      {
+        "at": 1795944600000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 4
+      },
+      {
+        "at": 1795945500000,
+        "joined": 2,
+        "left": 1,
+        "viewers": 6
+      },
+      {
+        "at": 1795946400000,
+        "joined": 1,
+        "left": 0,
+        "viewers": 6
+      },
+      {
+        "at": 1795947300000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 5
+      },
+      {
+        "at": 1795948200000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 5
+      },
+      {
+        "at": 1795949100000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 5
+      },
+      {
+        "at": 1796311800000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 3
+      },
+      {
+        "at": 1796312700000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 1
+      },
+      {
+        "at": 1796313600000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 1
+      },
+      {
+        "at": 1796314500000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 1
+      },
+      {
+        "at": 1796315400000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 2
+      },
+      {
+        "at": 1796399100000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 1
+      },
+      {
+        "at": 1796400000000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 1
+      },
+      {
+        "at": 1796400900000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 4
+      },
+      {
+        "at": 1796401800000,
+        "joined": 1,
+        "left": 0,
+        "viewers": 4
+      },
+      {
+        "at": 1796402700000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 6
+      },
+      {
+        "at": 1796403600000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 4
+      },
+      {
+        "at": 1796404500000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 4
+      },
+      {
+        "at": 1796405400000,
+        "joined": 6,
+        "left": 3,
+        "viewers": 5
+      },
+      {
+        "at": 1796406300000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 4
+      },
+      {
+        "at": 1796407200000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 1
+      },
+      {
+        "at": 1796462100000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 4
+      },
+      {
+        "at": 1796463000000,
+        "joined": 1,
+        "left": 0,
+        "viewers": 5
+      },
+      {
+        "at": 1796463900000,
+        "joined": 3,
+        "left": 0,
+        "viewers": 5
+      },
+      {
+        "at": 1796464800000,
+        "joined": 1,
+        "left": 0,
+        "viewers": 6
+      },
+      {
+        "at": 1796465700000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 6
+      },
+      {
+        "at": 1796466600000,
+        "joined": 1,
+        "left": 0,
+        "viewers": 4
+      },
+      {
+        "at": 1796467500000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 5
+      },
+      {
+        "at": 1796468400000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 5
+      },
+      {
+        "at": 1796469300000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 6
+      },
+      {
+        "at": 1796470200000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 6
+      },
+      {
+        "at": 1796483700000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 1
+      },
+      {
+        "at": 1796484600000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 1
+      },
+      {
+        "at": 1796485500000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 1
+      },
+      {
+        "at": 1796488200000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 3
+      },
+      {
+        "at": 1796489100000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 3
+      },
+      {
+        "at": 1796490000000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 4
+      },
+      {
+        "at": 1796490900000,
+        "joined": 1,
+        "left": 0,
+        "viewers": 7
+      },
+      {
+        "at": 1796491800000,
+        "joined": 1,
+        "left": 0,
+        "viewers": 6
+      },
+      {
+        "at": 1796492700000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 6
+      },
+      {
+        "at": 1796493600000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 5
+      },
+      {
+        "at": 1796494500000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 7
+      },
+      {
+        "at": 1796495400000,
+        "joined": 1,
+        "left": 1,
+        "viewers": 7
+      },
+      {
+        "at": 1796496300000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 4
+      },
+      {
+        "at": 1796500800000,
+        "joined": 1,
+        "left": 0,
+        "viewers": 0
+      },
+      {
+        "at": 1796547600000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 1
+      },
+      {
+        "at": 1796548500000,
+        "joined": 2,
+        "left": 1,
+        "viewers": 6
+      },
+      {
+        "at": 1796549400000,
+        "joined": 2,
+        "left": 0,
+        "viewers": 7
+      },
+      {
+        "at": 1796550300000,
+        "joined": 1,
+        "left": 0,
+        "viewers": 6
+      },
+      {
+        "at": 1796551200000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 8
+      },
+      {
+        "at": 1796552100000,
+        "joined": 1,
+        "left": 0,
+        "viewers": 9
+      },
+      {
+        "at": 1796553000000,
+        "joined": 1,
+        "left": 0,
+        "viewers": 8
+      },
+      {
+        "at": 1796553900000,
+        "joined": 1,
+        "left": 0,
+        "viewers": 8
+      },
+      {
+        "at": 1796554800000,
+        "joined": 1,
+        "left": 0,
+        "viewers": 10
+      },
+      {
+        "at": 1796555700000,
+        "joined": 1,
+        "left": 0,
+        "viewers": 8
+      },
+      {
+        "at": 1796556600000,
+        "joined": 1,
+        "left": 0,
+        "viewers": 7
+      },
+      {
+        "at": 1796572800000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 5
+      },
+      {
+        "at": 1796573700000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 7
+      },
+      {
+        "at": 1796574600000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 7
+      },
+      {
+        "at": 1796575500000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 7
+      },
+      {
+        "at": 1796576400000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 9
+      },
+      {
+        "at": 1796577300000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 10
+      },
+      {
+        "at": 1796578200000,
+        "joined": 1,
+        "left": 0,
+        "viewers": 7
+      },
+      {
+        "at": 1796579100000,
+        "joined": 1,
+        "left": 0,
+        "viewers": 7
+      },
+      {
+        "at": 1796580000000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 8
+      },
+      {
+        "at": 1796832900000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 5
+      },
+      {
+        "at": 1796833800000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 5
+      },
+      {
+        "at": 1796834700000,
+        "joined": 1,
+        "left": 0,
+        "viewers": 5
+      },
+      {
+        "at": 1796835600000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 8
+      },
+      {
+        "at": 1796836500000,
+        "joined": 6,
+        "left": 2,
+        "viewers": 10
+      },
+      {
+        "at": 1796837400000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 10
+      },
+      {
+        "at": 1796838300000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 9
+      },
+      {
+        "at": 1796839200000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 7
+      },
+      {
+        "at": 1796840100000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 5
+      },
+      {
+        "at": 1796921100000,
+        "joined": 1,
+        "left": 0,
+        "viewers": 3
+      },
+      {
+        "at": 1796922000000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 6
+      },
+      {
+        "at": 1796922900000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 6
+      },
+      {
+        "at": 1796923800000,
+        "joined": 2,
+        "left": 1,
+        "viewers": 6
+      },
+      {
+        "at": 1796924700000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 7
+      },
+      {
+        "at": 1796925600000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 6
+      },
+      {
+        "at": 1796997600000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 1
+      },
+      {
+        "at": 1796998500000,
+        "joined": 2,
+        "left": 1,
+        "viewers": 2
+      },
+      {
+        "at": 1796999400000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 5
+      },
+      {
+        "at": 1797000300000,
+        "joined": 1,
+        "left": 0,
+        "viewers": 3
+      },
+      {
+        "at": 1797001200000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 3
+      },
+      {
+        "at": 1797002100000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 3
+      },
+      {
+        "at": 1797003000000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 1
+      },
+      {
+        "at": 1797003900000,
+        "joined": 1,
+        "left": 0,
+        "viewers": 1
+      },
+      {
+        "at": 1797004800000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 3
+      },
+      {
+        "at": 1797063300000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 3
+      },
+      {
+        "at": 1797064200000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 3
+      },
+      {
+        "at": 1797065100000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 3
+      },
+      {
+        "at": 1797066000000,
+        "joined": 1,
+        "left": 1,
+        "viewers": 4
+      },
+      {
+        "at": 1797098400000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 3
+      },
+      {
+        "at": 1797175800000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 2
+      },
+      {
+        "at": 1797606900000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 3
+      },
+      {
+        "at": 1797607800000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 4
+      },
+      {
+        "at": 1797608700000,
+        "joined": 1,
+        "left": 1,
+        "viewers": 4
+      },
+      {
+        "at": 1797609600000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 4
+      },
+      {
+        "at": 1797610500000,
+        "joined": 1,
+        "left": 0,
+        "viewers": 4
+      },
+      {
+        "at": 1797611400000,
+        "joined": 1,
+        "left": 0,
+        "viewers": 4
+      },
+      {
+        "at": 1797668100000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 1
+      },
+      {
+        "at": 1797669000000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 4
+      },
+      {
+        "at": 1797669900000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 5
+      },
+      {
+        "at": 1797670800000,
+        "joined": 1,
+        "left": 0,
+        "viewers": 4
+      },
+      {
+        "at": 1797671700000,
+        "joined": 1,
+        "left": 0,
+        "viewers": 3
+      },
+      {
+        "at": 1797672600000,
+        "joined": 3,
+        "left": 0,
+        "viewers": 4
+      },
+      {
+        "at": 1797673500000,
+        "joined": 1,
+        "left": 0,
+        "viewers": 5
+      },
+      {
+        "at": 1797674400000,
+        "joined": 8,
+        "left": 3,
+        "viewers": 6
+      },
+      {
+        "at": 1797675300000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 5
+      },
+      {
+        "at": 1797676200000,
+        "joined": 6,
+        "left": 3,
+        "viewers": 5
+      },
+      {
+        "at": 1797677100000,
+        "joined": 6,
+        "left": 3,
+        "viewers": 5
+      },
+      {
+        "at": 1797696900000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 3
+      },
+      {
+        "at": 1797697800000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 3
+      },
+      {
+        "at": 1797698700000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 3
+      },
+      {
+        "at": 1797699600000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 4
+      },
+      {
+        "at": 1797757200000,
+        "joined": 1,
+        "left": 0,
+        "viewers": 2
+      },
+      {
+        "at": 1797758100000,
+        "joined": 4,
+        "left": 1,
+        "viewers": 7
+      },
+      {
+        "at": 1797759000000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 8
+      },
+      {
+        "at": 1797759900000,
+        "joined": 2,
+        "left": 0,
+        "viewers": 8
+      },
+      {
+        "at": 1797760800000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 11
+      },
+      {
+        "at": 1797761700000,
+        "joined": 17,
+        "left": 9,
+        "viewers": 7
+      },
+      {
+        "at": 1797762600000,
+        "joined": 7,
+        "left": 3,
+        "viewers": 7
+      },
+      {
+        "at": 1797763500000,
+        "joined": 30,
+        "left": 14,
+        "viewers": 9
+      },
+      {
+        "at": 1797764400000,
+        "joined": 17,
+        "left": 8,
+        "viewers": 10
+      },
+      {
+        "at": 1797765300000,
+        "joined": 13,
+        "left": 6,
+        "viewers": 8
+      },
+      {
+        "at": 1797778800000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 3
+      },
+      {
+        "at": 1797779700000,
+        "joined": 5,
+        "left": 1,
+        "viewers": 9
+      },
+      {
+        "at": 1797780600000,
+        "joined": 6,
+        "left": 3,
+        "viewers": 8
+      },
+      {
+        "at": 1797781500000,
+        "joined": 2,
+        "left": 1,
+        "viewers": 8
+      },
+      {
+        "at": 1797782400000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 9
+      },
+      {
+        "at": 1797783300000,
+        "joined": 1,
+        "left": 0,
+        "viewers": 10
+      },
+      {
+        "at": 1797784200000,
+        "joined": 7,
+        "left": 2,
+        "viewers": 11
+      },
+      {
+        "at": 1797785100000,
+        "joined": 8,
+        "left": 4,
+        "viewers": 10
+      },
+      {
+        "at": 1797786000000,
+        "joined": 2,
+        "left": 1,
+        "viewers": 10
+      },
+      {
+        "at": 1797791400000,
+        "joined": 1,
+        "left": 1,
+        "viewers": 0
+      },
+      {
+        "at": 1797852600000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 3
+      },
+      {
+        "at": 1797853500000,
+        "joined": 2,
+        "left": 0,
+        "viewers": 5
+      },
+      {
+        "at": 1797854400000,
+        "joined": 4,
+        "left": 2,
+        "viewers": 8
+      },
+      {
+        "at": 1797855300000,
+        "joined": 1,
+        "left": 0,
+        "viewers": 7
+      },
+      {
+        "at": 1797856200000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 7
+      },
+      {
+        "at": 1797857100000,
+        "joined": 3,
+        "left": 1,
+        "viewers": 7
+      },
+      {
+        "at": 1797858000000,
+        "joined": 1,
+        "left": 0,
+        "viewers": 8
+      },
+      {
+        "at": 1797858900000,
+        "joined": 1,
+        "left": 1,
+        "viewers": 0
+      },
+      {
+        "at": 1797859800000,
+        "joined": 1,
+        "left": 0,
+        "viewers": 0
+      },
+      {
+        "at": 1798211700000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 4
+      },
+      {
+        "at": 1798212600000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 5
+      },
+      {
+        "at": 1798213500000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 5
+      },
+      {
+        "at": 1798214400000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 7
+      },
+      {
+        "at": 1798215300000,
+        "joined": 2,
+        "left": 1,
+        "viewers": 10
+      },
+      {
+        "at": 1798216200000,
+        "joined": 9,
+        "left": 4,
+        "viewers": 11
+      },
+      {
+        "at": 1798217100000,
+        "joined": 3,
+        "left": 0,
+        "viewers": 9
+      },
+      {
+        "at": 1798218000000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 6
+      },
+      {
+        "at": 1798218900000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 5
+      },
+      {
+        "at": 1798219800000,
+        "joined": 1,
+        "left": 1,
+        "viewers": 2
+      },
+      {
+        "at": 1798274700000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 1
+      },
+      {
+        "at": 1798275600000,
+        "joined": 10,
+        "left": 4,
+        "viewers": 5
+      },
+      {
+        "at": 1798276500000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 5
+      },
+      {
+        "at": 1798277400000,
+        "joined": 2,
+        "left": 1,
+        "viewers": 7
+      },
+      {
+        "at": 1798278300000,
+        "joined": 4,
+        "left": 2,
+        "viewers": 9
+      },
+      {
+        "at": 1798279200000,
+        "joined": 6,
+        "left": 2,
+        "viewers": 9
+      },
+      {
+        "at": 1798280100000,
+        "joined": 4,
+        "left": 2,
+        "viewers": 10
+      },
+      {
+        "at": 1798281000000,
+        "joined": 14,
+        "left": 7,
+        "viewers": 8
+      },
+      {
+        "at": 1798281900000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 7
+      },
+      {
+        "at": 1798282800000,
+        "joined": 0,
+        "left": 0,
+        "viewers": 7
+      }
+    ]
+  }
+}

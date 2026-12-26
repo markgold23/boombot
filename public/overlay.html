@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Boombot — эффект фолловера</title>
+  <style>
+    html, body { margin: 0; width: 100%; height: 100%; background: transparent; overflow: hidden; }
+    #stage {
+      position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
+      gap: 18px; opacity: 0; pointer-events: none;
+    }
+    #stage img {
+      max-width: 78vw; max-height: 68vh; object-fit: contain;
+      filter: drop-shadow(0 12px 34px rgba(0, 0, 0, 0.65));
+    }
+    #caption {
+      max-width: 80vw;
+      font: 700 42px/1.2 "Segoe UI", Arial, sans-serif;
+      text-align: center;
+      color: #fff;
+      text-shadow: 0 2px 4px rgba(0,0,0,.85), 0 8px 24px rgba(0,0,0,.55);
+      word-break: break-word;
+      white-space: pre-wrap;
+    }
+    #caption:empty { display: none; }
+    #error {
+      position: fixed; left: 12px; bottom: 12px; max-width: 420px;
+      color: #ffb4b4; font: 12px/1.5 Arial, sans-serif;
+      background: rgba(10, 12, 17, 0.82); padding: 8px 10px; border-radius: 8px;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div id="stage"><img id="pic" alt=""><div id="caption"></div></div>
+  <audio id="sound" preload="auto"></audio>
+  <div id="error"></div>
+  <script>
+    (function () {
+      'use strict';
+      const key = new URLSearchParams(location.search).get('key') || '';
+      const stage = document.getElementById('stage');
+      const pic = document.getElementById('pic');
+      const sound = document.getElementById('sound');
+      const errorBox = document.getElementById('error');
+      let after = 0;
+      let settings = null;
+      let holdTimer = null;
+      let fadeTimer = null;
+      let playing = false;
+
+      function showError(text) {
+        errorBox.textContent = text;
+        errorBox.style.display = 'block';
+      }
+
+      function stopTimers() {
+        if (holdTimer) { clearTimeout(holdTimer); holdTimer = null; }
+        if (fadeTimer) { clearInterval(fadeTimer); fadeTimer = null; }
+      }
+
+      function fadeOut(fadeMs) {
+        if (!playing) return;
+        const baseVolume = Math.max(0, Math.min(1, Number(settings.volume ?? 100) / 100));
+        const startVolume = baseVolume;
+        stage.style.transition = 'opacity ' + fadeMs + 'ms linear';
+        // Форсируем перерисовку: transition должен стартовать даже в фоновой вкладке OBS.
+        void stage.offsetWidth;
+        stage.style.opacity = '0';
+        const started = performance.now();
+        fadeTimer = setInterval(function () {
+          const k = Math.min(1, (performance.now() - started) / fadeMs);
+          sound.volume = Math.max(0, startVolume * (1 - k));
+          if (k >= 1) {
+            clearInterval(fadeTimer);
+            fadeTimer = null;
+            try { sound.pause(); } catch (_) {}
+            playing = false;
+          }
+        }, 50);
+      }
+
+      function playEffect() {
+        if (!settings || !settings.enabled) return;
+        if (!settings.photoUrl && !settings.audioUrl) return;
+        stopTimers();
+        playing = true;
+        const playMs = Math.min(10, Math.max(1, Number(settings.playSec) || 5)) * 1000;
+        const fadeMs = Math.min(10, Math.max(1, Number(settings.fadeSec) || 2)) * 1000;
+        const caption = document.getElementById('caption');
+
+        stage.style.transition = 'none';
+        stage.style.opacity = '1';
+        if (settings.photoUrl) {
+          pic.src = settings.photoUrl + (settings.photoUrl.indexOf('?') >= 0 ? '&' : '?') + 't=' + Date.now();
+          pic.style.display = 'block';
+        } else {
+          pic.removeAttribute('src');
+          pic.style.display = 'none';
+        }
+        if (caption) {
+          caption.textContent = String(settings.caption || '').trim();
+          caption.style.color = String(settings.captionColor || '#ffffff');
+        }
+
+        try {
+          sound.pause();
+          sound.volume = Math.max(0, Math.min(1, Number(settings.volume ?? 100) / 100));
+          if (settings.audioUrl) {
+            sound.src = settings.audioUrl;
+            sound.currentTime = 0;
+            const p = sound.play();
+            if (p && typeof p.catch === 'function') p.catch(function () {});
+          } else {
+            sound.removeAttribute('src');
+          }
+        } catch (_) {}
+
+        holdTimer = setTimeout(function () { fadeOut(fadeMs); }, playMs);
+      }
+
+      async function poll() {
+        try {
+          const url = '/api/overlay/poll?key=' + encodeURIComponent(key) + '&after=' + after;
+          const r = await fetch(url, { cache: 'no-store' }).then(function (x) { return x.json(); });
+          if (!r || !r.ok) {
+            showError((r && r.error) || 'Оверлей не подключён');
+            return;
+          }
+          errorBox.style.display = 'none';
+          settings = r.effect || null;
+          if (Number(r.id) > after) after = Number(r.id);
+          const events = Array.isArray(r.events) ? r.events : [];
+          for (const ev of events) playEffect();
+        } catch (_) {
+          showError('Панель бота недоступна — проверьте, что она запущена');
+        }
+      }
+
+      if (!key) showError('В ссылке нет ключа — скопируйте её заново в панели');
+      setInterval(poll, 700);
+      poll();
+    })();
+  </script>
+</body>
+</html>

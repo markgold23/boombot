@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Boombot — панель</title>
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="avatar.png">
+  <link rel="apple-touch-icon" href="avatar.png">
+  <link rel="stylesheet" href="style.css?v=light1">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <img class="brand-avatar" src="avatar.png" alt="" width="38" height="38">
+        </div>
+        <div class="brand-text">
+          <strong>Boombot</strong>
+          <span>панель управления</span>
+        </div>
+      </div>
+
+      <nav class="nav" id="nav">
+        <button class="nav-item" data-tab="overview">
+          <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>
+          <span>Обзор</span>
+        </button>
+        <button class="nav-item" data-tab="assistant">
+          <svg viewBox="0 0 24 24"><path d="M12 3l1.9 4.6L18.5 9.5l-4.6 1.9L12 16l-1.9-4.6L5.5 9.5l4.6-1.9z"/><path d="M18 15l.9 2.1L21 18l-2.1.9L18 21l-.9-2.1L15 18l2.1-.9z"/></svg>
+          <span>Умный помощник</span>
+        </button>
+        <button class="nav-item" data-tab="responder">
+          <svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8"/><path d="M8 12h5"/></svg>
+          <span>Умный ответчик</span>
+        </button>
+        <button class="nav-item" data-tab="commands">
+          <svg viewBox="0 0 24 24"><path d="M5 7l5 5-5 5"/><path d="M13 17h7"/></svg>
+          <span>Команды</span>
+        </button>
+        <button class="nav-item" data-tab="timers">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          <span>Таймеры</span>
+        </button>
+        <button class="nav-item" data-tab="moderation">
+          <svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg>
+          <span>Модерация</span>
+        </button>
+        <button class="nav-item" data-tab="quick">
+          <svg viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>
+          <span>Быстрое действие</span>
+        </button>
+        <button class="nav-item" data-tab="logs">
+          <svg viewBox="0 0 24 24"><path d="M5 4h14v16H5z"/><path d="M8 8h8"/><path d="M8 12h8"/><path d="M8 16h5"/></svg>
+          <span>Логи</span>
+        </button>
+        <button class="nav-item" data-tab="points">
+          <svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>
+          <span>Баллы</span>
+        </button>
+        <button class="nav-item" data-tab="giveaway">
+          <svg viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M5 12v9h14v-9"/><path d="M12 8v13"/><path d="M12 8S9 3 6.5 4.5 9 8 12 8s5.5.5 5.5-3S12 8 12 8z"/></svg>
+          <span>Розыгрыш</span>
+        </button>
+        <button class="nav-item" data-tab="poll">
+          <svg viewBox="0 0 24 24"><path d="M4 20V10"/><path d="M10 20V4"/><path d="M16 20v-7"/><path d="M22 20H2"/></svg>
+          <span>Опросы</span>
+        </button>
+        <button class="nav-item" data-tab="audience">
+          <svg viewBox="0 0 24 24"><circle cx="9" cy="7" r="4"/><path d="M2 21v-2a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v2"/><path d="M19 8v6"/><path d="M22 11h-6"/></svg>
+          <span>Отслеживание аудитории</span>
+        </button>
+        <button class="nav-item" data-tab="settings">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M4 12h3"/><path d="M17 12h3"/><path d="M12 4v3"/><path d="M12 17v3"/><path d="M6.3 6.3l2.1 2.1"/><path d="M15.6 15.6l2.1 2.1"/><path d="M17.7 6.3l-2.1 2.1"/><path d="M8.4 15.6l-2.1 2.1"/></svg>
+          <span>Настройки</span>
+        </button>
+        <button class="nav-item" data-tab="connection" data-owner-only hidden>
+          <svg viewBox="0 0 24 24"><path d="M9 3v6"/><path d="M15 3v6"/><path d="M6 9h12v4a6 6 0 0 1-12 0z"/><path d="M12 19v3"/></svg>
+          <span>Подключение</span>
+        </button>
+        <button class="nav-item" data-tab="botsettings" data-owner-only hidden>
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .34 1.87l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06A1.7 1.7 0 0 0 15 19.4a1.7 1.7 0 0 0-1 .6 1.7 1.7 0 0 0-.4 1.1V21a2 2 0 1 1-4 0v-.09A1.7 1.7 0 0 0 8.6 19.4a1.7 1.7 0 0 0-1.87.34l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.7 1.7 0 0 0 4.6 15a1.7 1.7 0 0 0-.6-1 1.7 1.7 0 0 0-1.1-.4H3a2 2 0 1 1 0-4h.09A1.7 1.7 0 0 0 4.6 8.6a1.7 1.7 0 0 0-.34-1.87l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.7 1.7 0 0 0 9 4.6a1.7 1.7 0 0 0 1-.6 1.7 1.7 0 0 0 .4-1.1V3a2 2 0 1 1 4 0v.09A1.7 1.7 0 0 0 15.4 4.6a1.7 1.7 0 0 0 1.87-.34l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.7 1.7 0 0 0 19.4 9c.14.35.37.67.65.94.3.26.68.41 1.08.4H21a2 2 0 1 1 0 4h-.09a1.7 1.7 0 0 0-1.51.66z"/></svg>
+          <span>Настройка бота</span>
+        </button>
+        <button class="nav-item" data-tab="users" data-owner-only hidden>
+          <svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M2.5 20c0-3.6 2.9-6.5 6.5-6.5s6.5 2.9 6.5 6.5"/><circle cx="17.5" cy="9" r="2.6"/><path d="M15.2 14.4c.7-.3 1.5-.4 2.3-.4 2.8 0 5 2.2 5 5"/></svg>
+          <span>Пользователи</span>
+        </button>
+        <button class="nav-item" data-tab="support">
+          <svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-8 8H7l-4 2v-6.5A8 8 0 0 1 11 4h2a8 8 0 0 1 8 8z"/><path d="M9.5 10a2.5 2.5 0 1 1 3.6 2.2c-.7.4-1.1 1-1.1 1.8"/><path d="M12 17h.01"/></svg>
+          <span>Поддержка</span>
+        </button>
+        <button class="nav-item" data-tab="tickets" data-admin-only hidden>
+          <svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M4 9h16"/><path d="M8 13h8"/><path d="M8 16h5"/></svg>
+          <span>Проблемы и решения</span>
+          <span class="nav-badge" id="tickets-badge" hidden></span>
+        </button>
+        <button class="nav-item" data-tab="about">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 8h.01"/></svg>
+          <span>О нас</span>
+        </button>
+        <button class="nav-item" data-tab="creators">
+          <svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17.5" cy="9" r="2.5"/><path d="M15 14.2c.8-.4 1.6-.6 2.5-.6 2.5 0 4.5 2 4.5 4.4"/></svg>
+          <span>Создатели</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-foot">
+        <div class="token-chip" id="token-chip" hidden>
+          <div class="token-chip-head">
+            <span>Токены · <b id="token-chip-requests">—</b></span>
+            <button class="token-eye" id="token-eye" type="button" title="Скрыть таймер" aria-label="Скрыть таймер">
+              <svg viewBox="0 0 24 24"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12z"/><circle cx="12" cy="12" r="2.6"/></svg>
+            </button>
+          </div>
+          <div class="token-chip-time"><span id="token-time">--:--:--</span><small>до обновления</small></div>
+          <div class="token-chip-bar"><i id="token-bar"></i></div>
+        </div>
+        <div class="user-box" id="user-box">
+          <div class="user-box-top">
+            <img class="user-box-avatar" id="user-box-avatar" src="" alt="" hidden>
+            <span class="user-box-badge" id="user-box-badge" hidden>АДМИН</span>
+          </div>
+          <div class="user-box-info">
+            <div class="user-box-name" id="user-box-name">Гость</div>
+            <div class="user-box-role" id="user-box-role">не авторизован</div>
+          </div>
+          <div class="user-box-actions">
+            <a class="btn btn-mini btn-primary" id="user-box-login" href="/auth/start?type=user" target="_top">Войти через Twitch</a>
+            <button class="btn btn-mini btn-primary" id="user-box-connect" type="button" hidden>Подключить бота</button>
+            <button class="user-box-logout" id="user-box-logout" type="button" hidden>Выйти</button>
+          </div>
+        </div>
+        <div class="mini-status" id="side-status">
+          <span class="dot"></span>
+          <span class="mini-status-text">Проверяю…</span>
+        </div>
+        <div class="side-ver">Boombot v3.0 · MisevenBat<br>создатель miseven15</div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="topbar-title">
+          <span class="page-icon" id="page-icon" aria-hidden="true"></span>
+          <div class="topbar-heading">
+            <h1 id="page-title">Обзор</h1>
+            <p id="page-sub">Всё, что происходит в чате — в одном окне</p>
+          </div>
+        </div>
+        <div class="topbar-actions">
+          <div class="channel-pick">
+            <label for="channel-select">Канал</label>
+            <select id="channel-select" aria-label="Активный канал"><option value="">загрузка…</option></select>
+          </div>
+          <button class="btn btn-mini btn-ghost" id="top-sub-btn" data-act="sub-open" type="button">Подписка <b class="nav-badge" id="sub-badge" hidden>0</b></button>
+          <button class="btn btn-mini btn-ghost" id="top-logout" data-act="user-logout" type="button" hidden>Выйти</button>
+          <div class="conn-pill" id="conn-pill"><span class="dot"></span><span>Проверяю…</span></div>
+        </div>
+      </header>
+
+      <section class="view" id="view" aria-live="polite">
+        <div class="loading">Загружаю данные…</div>
+      </section>
+    </main>
+  </div>
+
+  <div class="modal-backdrop" id="gift-modal" hidden>
+    <div class="modal gift-modal" role="dialog" aria-modal="true" aria-labelledby="gift-modal-title">
+      <div class="gift-anim" aria-hidden="true"><span></span><span></span><span></span></div>
+      <h2 id="gift-modal-title">Вам пришёл подарок!</h2>
+      <p id="gift-modal-text" class="muted">Кто-то подарил вам платную подписку.</p>
+      <div class="row-tight" style="justify-content:center;margin-top:16px">
+        <button class="btn btn-primary" id="gift-claim-btn" type="button">Забрать</button>
+      </div>
+    </div>
+  </div>
+  <div class="modal-backdrop" id="gift-claim-modal" hidden>
+    <div class="modal gift-modal" role="dialog" aria-modal="true" aria-labelledby="gift-claim-title">
+      <h2 id="gift-claim-title">Подарок получен</h2>
+      <div class="gift-transfer" id="gift-transfer"></div>
+      <p id="gift-claim-text" class="muted"></p>
+      <div class="row-tight" style="justify-content:center;margin-top:16px">
+        <button class="btn btn-primary" id="gift-close-btn" type="button">Отлично</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+  <div class="modal-backdrop" id="sub-modal" hidden>
+    <div class="modal-card sub-modal-card" role="dialog" aria-modal="true" aria-label="Подписка">
+      <button class="btn btn-mini btn-ghost modal-close" type="button" data-act="sub-close" aria-label="Закрыть">✕</button>
+      <div id="sub-modal-body"></div>
+    </div>
+  </div>
+</body>
+</html>
