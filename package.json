@@ -1,0 +1,18 @@
+{
+  "name": "boombot",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Boombot — чат-бот Twitch для проекта MisevenBat. Создатель: miseven15.",
+  "main": "src/app.js",
+  "author": "miseven15",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node src/app.js",
+    "test": "node test/sim.js"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

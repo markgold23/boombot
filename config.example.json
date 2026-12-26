@@ -1,0 +1,20 @@
+{
+  "port": 8530,
+  "clientId": "",
+  "clientSecret": "",
+  "redirectUri": "http://localhost:8530/auth/callback",
+  "panelUrl": "",
+  "channel": "",
+  "bot": {
+    "login": "",
+    "userId": "",
+    "token": "",
+    "refresh": ""
+  },
+  "broadcaster": {
+    "login": "",
+    "userId": "",
+    "token": "",
+    "refresh": ""
+  }
+}

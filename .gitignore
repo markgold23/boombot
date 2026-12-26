@@ -1,0 +1,11 @@
+﻿node_modules/
+*.log
+data/config.json
+data/accounts.json
+data/assistant.json
+data/panel.log
+data/panel.log.old
+data/watchdog.log
+data/mod-debug.log
+data/*.bak-*
+data/*.broken-*
