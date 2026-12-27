@@ -126,7 +126,10 @@ function main() {
 
   // Если Twitch не принял токен бота (истёк), обновляем его и переподключаемся.
   let lastBotRefresh = 0;
+  let lastCredentialError = 0;
   const recoverBotToken = async () => {
+    // Если секрет Twitch неверный, повтор каждые 30 секунд только заливает логи.
+    if (Date.now() - lastCredentialError < 300000) return;
     if (Date.now() - lastBotRefresh < 30000) return;
     lastBotRefresh = Date.now();
     const bot = config.get().bot;
@@ -140,11 +143,20 @@ function main() {
       log('токен бота обновлён — переподключаюсь…');
       await server.connectAll();
     } catch (e) {
-      log('не удалось обновить токен бота:', e.message);
+      if (/invalid client|unauthorized client|invalid_client/i.test(String(e.message))) {
+        lastCredentialError = Date.now();
+        log('ОШИБКА TWITCH: неверный Client ID или Client Secret. Откройте панель → «Настройки» и вставьте актуальный Client Secret из консоли разработчика Twitch (либо обновите TWITCH_CLIENT_ID/TWITCH_CLIENT_SECRET в Railway Variables), затем нажмите «Подключить».');
+      } else {
+        log('не удалось обновить токен бота:', e.message);
+      }
     }
   };
   core.on('auth-error', msg => {
     log('авторизация:', msg);
+    if (/invalid client|unauthorized client|invalid_client/i.test(String(msg))) {
+      lastCredentialError = Date.now();
+      log('ОШИБКА TWITCH: неверный Client Secret — бот не сможет модерировать, пока секрет не обновлён.');
+    }
     if (/токен бота/i.test(String(msg))) recoverBotToken();
   });
   core.on('status', st => {

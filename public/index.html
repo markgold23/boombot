@@ -4,10 +4,38 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Boombot — панель</title>
-  <meta name="theme-color" content="#ffffff">
+  <meta name="theme-color" content="#0d1117">
   <link rel="icon" href="avatar.png">
   <link rel="apple-touch-icon" href="avatar.png">
-  <link rel="stylesheet" href="style.css?v=light1">
+  <link rel="stylesheet" href="style.css?v=dark4">
+  <script>
+  window.showBootError = function(msg){
+    var box = document.getElementById('bootError');
+    if (!box) {
+      box = document.createElement('div');
+      box.id = 'bootError';
+      box.style.cssText = 'position:fixed;inset:0;z-index:99999;display:flex;align-items:center;justify-content:center;padding:24px;background:#08090c;color:#eef2f7;font:14px/1.5 system-ui,sans-serif;';
+      document.body.appendChild(box);
+    }
+    var text = String(msg || 'Неизвестная ошибка загрузки панели');
+    box.innerHTML = '<div style="max-width:560px;width:100%;background:#101319;border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:24px;box-shadow:0 20px 60px rgba(0,0,0,.5)">' +
+      '<div style="font-size:18px;font-weight:800;margin-bottom:10px;color:#ff8f8f">Панель не загрузилась</div>' +
+      '<div style="color:#c7d2e0;white-space:pre-wrap;word-break:break-word;margin-bottom:16px">' +
+      text.replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }) +
+      '</div><button type="button" id="bootRetryBtn" style="padding:10px 18px;border-radius:10px;border:0;background:#4d9dff;color:#07101d;font-weight:700;cursor:pointer">Повторить</button></div>';
+    var btn = document.getElementById('bootRetryBtn');
+    if (btn) btn.onclick = function(){ location.reload(); };
+  };
+  window.addEventListener('error', function(e){
+    if (e && e.message && /app\.js|api|script/i.test(String(e.filename || '') + ' ' + e.message)) {
+      window.showBootError('Ошибка скрипта: ' + e.message);
+    }
+  });
+  window.addEventListener('unhandledrejection', function(e){
+    var r = e && e.reason;
+    window.showBootError('Ошибка загрузки: ' + (r && (r.message || r) || 'нет ответа сервера'));
+  });
+  </script>
 </head>
 <body>
   <div class="app">
@@ -188,7 +216,7 @@
   </div>
 
   <div class="toast" id="toast" role="status"></div>
-  <script src="app.js"></script>
+  <script src="app.js?v=dark4" onerror="window.showBootError && window.showBootError('Файл app.js не загрузился (проверьте redeploy на Railway)')"></script>
   <div class="modal-backdrop" id="sub-modal" hidden>
     <div class="modal-card sub-modal-card" role="dialog" aria-modal="true" aria-label="Доступ">
       <button class="btn btn-mini btn-ghost modal-close" type="button" data-act="sub-close" aria-label="Закрыть">✕</button>

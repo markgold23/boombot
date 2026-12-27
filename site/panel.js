@@ -5,13 +5,13 @@
  * 2) Выполните: node tools/sync-panel-url.js
  * 3) Опубликуйте папку site/ (npx surge . boombot.surge.sh)
  *
- * Если panelUrl пустой, ссылки ведут на https://boombot.up.railway.app (как раньше).
+ * Если panelUrl пустой, ссылки ведут на https://boombot-production-a2806593.up.railway.app (как раньше).
  */
 window.MISEVEN_PANEL_URL = "";
 
 (function () {
   var configured = String(window.MISEVEN_PANEL_URL || '').trim().replace(/\/+$/, '');
-  var base = configured || 'https://boombot.up.railway.app';
+  var base = configured || 'https://boombot-production-a2806593.up.railway.app';
 
   window.misevenPanelBase = base;
   window.misevenPanelUrl = function (path) {

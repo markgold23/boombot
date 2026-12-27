@@ -6005,26 +6005,44 @@ async function handleAppSubmit(e) {
 /* ------------------------------- запуск ------------------------------- */
 
 async function boot() {
-  try {
-    state = await api('/api/state');
-  } catch (e) {
-    view.innerHTML = empty('Панель не отвечает: ' + esc(e.message) + '. Проверь, что бот запущен (ВКЛЮЧИТЬ БОТА.bat).');
+  let lastErr = null;
+  for (let attempt = 0; attempt < 3; attempt++) {
+    try {
+      state = await api('/api/state');
+      lastErr = null;
+      break;
+    } catch (e) {
+      lastErr = e;
+      if (attempt < 2) await new Promise(r => setTimeout(r, 1200));
+    }
+  }
+  if (lastErr || !state) {
+    const msg = 'Панель не отвечает: ' + (lastErr ? lastErr.message : 'нет данных') +
+      '. Проверьте, что сервис Boombot запущен и задеплоен обновлённый код.';
+    view.innerHTML = empty(msg);
+    if (typeof window.showBootError === 'function') window.showBootError(msg);
     return;
   }
-  applyTheme(state && state.theme);
-  if (needsLogin()) {
-    tab = 'login';
-    applyChrome();
-    return renderLoginGate();
+  try {
+    applyTheme(state && state.theme);
+    if (needsLogin()) {
+      tab = 'login';
+      applyChrome();
+      return renderLoginGate();
+    }
+    if (isAuthed() && hasSub()) loadAssistant(true); maybeShowGiftModal();
+    const setup = new URLSearchParams(location.search).get('setup') === '1';
+    if (setup) history.replaceState(null, '', location.pathname + (location.hash || ''));
+    const initial = (location.hash || '').replace(/^#/, '');
+    const startTab = setup ? 'botsettings' : (META[initial] ? initial : (isViewerOnly() ? 'assistant' : 'overview'));
+    await openTab(startTab, false);
+    if (setup) toast('Сначала один раз заполните Client ID и Client Secret', 'err');
+    startPresenceTracking();
+  } catch (e) {
+    const msg = 'Ошибка отрисовки панели: ' + (e && e.message ? e.message : String(e));
+    if (typeof window.showBootError === 'function') window.showBootError(msg);
+    else view.innerHTML = empty(msg);
   }
-  if (isAuthed() && hasSub()) loadAssistant(true); maybeShowGiftModal();
-  const setup = new URLSearchParams(location.search).get('setup') === '1';
-  if (setup) history.replaceState(null, '', location.pathname + (location.hash || ''));
-  const initial = (location.hash || '').replace(/^#/, '');
-  const startTab = setup ? 'botsettings' : (META[initial] ? initial : (isViewerOnly() ? 'assistant' : 'overview'));
-  await openTab(startTab, false);
-  if (setup) toast('Сначала один раз заполните Client ID и Client Secret', 'err');
-  startPresenceTracking();
 }
 
 window.addEventListener('hashchange', () => {
