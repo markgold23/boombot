@@ -4,10 +4,10 @@
  * Чистые функции без сети и без файлов: их удобно проверять в тестах.
  */
 
-// Светлая панель: тёмный текст по умолчанию. Старый светлый дефолт
-// (#f2f5f8) был рассчитан на тёмный фон и теперь просто не читается.
-const THEME_DEFAULT_COLOR = '#14213a';
-const LEGACY_THEME_COLOR = '#f2f5f8';
+// Тёмная панель: светлый текст по умолчанию. Старый тёмно-синий дефолт
+// (#14213a) остался со светлой темы и на тёмном фоне не читается.
+const THEME_DEFAULT_COLOR = '#f2f5f8';
+const LEGACY_THEME_COLOR = '#14213a';
 const THEME_DEFAULT_FONT = '"Inter", "Segoe UI", system-ui, -apple-system, sans-serif';
 
 /** Варианты шрифта в выпадающем списке. Свой шрифт можно вписать вручную. */
@@ -24,10 +24,18 @@ const THEME_FONTS = [
  * Цвет и шрифт хранятся в аккаунте пользователя и никуда больше не попадают.
  * Цвет — только #RRGGBB, шрифт — строка из безопасных для CSS символов.
  */
+/** Тёмные оттенки (включая старый синий #14213a) не читаются на тёмной панели. */
+function isReadableOnDark(hex) {
+  const r = parseInt(hex.slice(1, 3), 16);
+  const g = parseInt(hex.slice(3, 5), 16);
+  const b = parseInt(hex.slice(5, 7), 16);
+  return 0.2126 * r + 0.7152 * g + 0.0722 * b >= 105;
+}
+
 function normalizeTheme(raw) {
   const r = raw && typeof raw === 'object' ? raw : {};
   const color = String(r.textColor || '').trim().toLowerCase();
-  const textColor = /^#[0-9a-f]{6}$/.test(color) && color !== LEGACY_THEME_COLOR
+  const textColor = /^#[0-9a-f]{6}$/.test(color) && color !== LEGACY_THEME_COLOR && isReadableOnDark(color)
     ? color : THEME_DEFAULT_COLOR;
   let fontFamily = String(r.fontFamily || '').trim().replace(/\s+/g, ' ');
   if (!fontFamily || fontFamily.length > 120 || !/^[A-Za-z0-9 ,'"_\-]+$/.test(fontFamily)) {

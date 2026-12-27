@@ -742,11 +742,25 @@ class Server {
       console.log(`[http] панель: ${base}`);
       console.log(`[http] панель доступна в сети: http://0.0.0.0:${port}`);
     });
+    // Railway иногда держит в настройках Networking старый порт (например 8530),
+    // хотя приложение получило PORT=8080. Слушаем оба, чтобы прокси не сбрасывал
+    // соединение (ECONNRESET) и белый экран загрузки не появлялся.
+    const altPort = Number(this.config.get().port) || 8530;
+    if (hosted && altPort !== port) {
+      this.altServer = http.createServer(handler);
+      configure(this.altServer);
+      this.altServer.on('error', err => {
+        console.warn('[http] дополнительный порт недоступен:', err && err.message ? err.message : err);
+      });
+      this.altServer.listen(altPort, '0.0.0.0', () => {
+        console.log(`[http] дополнительный порт: http://0.0.0.0:${altPort}`);
+      });
+    }
     return this.server;
   }
 
   stop() {
-    for (const srv of [this.server, this.server6]) {
+    for (const srv of [this.server, this.altServer, this.server6]) {
       try { if (srv) srv.close(); } catch (_) {}
     }
   }

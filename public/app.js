@@ -233,8 +233,8 @@ function versionLabel(v) {
   return `${m[1]}.${m[2]}${beta ? ' beta' : ''}`;
 }
 
-const THEME_DEFAULT_COLOR = '#14213a';
-const LEGACY_THEME_COLOR = '#f2f5f8';
+const THEME_DEFAULT_COLOR = '#f2f5f8';
+const LEGACY_THEME_COLOR = '#14213a';
 const THEME_DEFAULT_FONT = '"Inter", "Segoe UI", system-ui, -apple-system, sans-serif';
 const THEME_FONT_PRESETS = [
   { id: 'inter', label: 'Inter — по умолчанию', css: THEME_DEFAULT_FONT },
@@ -248,13 +248,20 @@ const THEME_FONT_PRESETS = [
 function normalizeThemeClient(raw) {
   const r = raw && typeof raw === 'object' ? raw : {};
   const color = String(r.textColor || '').trim().toLowerCase();
-  const textColor = /^#[0-9a-f]{6}$/.test(color) && color !== LEGACY_THEME_COLOR
+  const textColor = /^#[0-9a-f]{6}$/.test(color) && color !== LEGACY_THEME_COLOR && isReadableOnDark(color)
     ? color : THEME_DEFAULT_COLOR;
   let fontFamily = String(r.fontFamily || '').trim().replace(/\s+/g, ' ');
   if (!fontFamily || fontFamily.length > 120 || !/^[A-Za-z0-9 ,'"_\-]+$/.test(fontFamily)) {
     fontFamily = THEME_DEFAULT_FONT;
   }
   return { textColor, fontFamily };
+}
+
+function isReadableOnDark(hex) {
+  const r = parseInt(hex.slice(1, 3), 16);
+  const g = parseInt(hex.slice(3, 5), 16);
+  const b = parseInt(hex.slice(5, 7), 16);
+  return 0.2126 * r + 0.7152 * g + 0.0722 * b >= 105;
 }
 
 function applyTheme(raw) {
